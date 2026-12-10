@@ -1,6 +1,756 @@
 {
-  "updated_at": "2026-11-22",
+  "updated_at": "2026-12-10",
   "days": [
+    {
+      "date": "2026-12-01",
+      "wechat": [
+        {
+          "title": "达斯·维达的声音曾通过 AI 重现，这件事发生在配音演员生前",
+          "source": "Respeecher 项目记录",
+          "published": "《欧比旺》于 2022 年播出",
+          "text": "Respeecher 的项目记录注明，《欧比旺》曾以合成语音再现 James Earl Jones 版达斯·维达的声音，这项合作发生在演员生前。以此追问：生前对一个角色的授权，和身后继续使用演员的声音，是不是同一件事？",
+          "links": [
+            {
+              "label": "Respeecher 官方项目履历",
+              "url": "https://www.respeecher.com/about-us"
+            }
+          ]
+        },
+        {
+          "title": "文学翻译者开始担心，自己的工作会变成替机器修改文字",
+          "source": "英国作家协会（SoA）原始调查",
+          "published": "2024-04-11",
+          "text": "英国作家协会的调查中，一些翻译工作者报告曾因生成式 AI 流失工作或减少收入。可以继续访谈文学译者：拿到一份机器译稿再修，和从原文起笔，做的究竟是不是同一份工作？调查是受访者自报，不代表行业整体比例。",
+          "links": [
+            {
+              "label": "英国作家协会原始调查",
+              "url": "https://societyofauthors.org/2024/04/11/soa-survey-reveals-a-third-of-translators-and-quarter-of-illustrators-losing-work-to-ai/"
+            }
+          ]
+        },
+        {
+          "title": "越相信 AI 的知识工作者，越少主动进行批判性思考？",
+          "source": "微软研究院与卡内基梅隆大学 CHI 论文",
+          "published": "2025 年",
+          "text": "研究团队调查了 319 名知识工作者，发现对生成式 AI 更有信心，与较少的自报批判性思考相关；部分工作则转向验证和整合答案。它不是认知退化的因果证据，可以用来访谈人们何时复核、何时直接接受建议。",
+          "links": [
+            {
+              "label": "微软研究院论文页",
+              "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": []
+    },
+    {
+      "date": "2026-11-30",
+      "wechat": [
+        {
+          "title": "洛天依背后的人类声音",
+          "source": "Yamaha VOCALOID 官方产品资料",
+          "published": "历史素材",
+          "text": "Yamaha 的官方资料列出洛天依声库的声源是山新。在生成式 AI 流行以前，虚拟歌声已经需要声源录制和创作者调校。可以对照两代技术讨论：当角色成为“歌手”，观众能看到多少背后的人的劳动？",
+          "links": [
+            {
+              "label": "VOCALOID 官方声库资料",
+              "url": "https://www.vocaloid.com/en/products/show/v5l_tianyi_en"
+            }
+          ]
+        },
+        {
+          "title": "印度女性参与建设本土语言的语音数据库",
+          "source": "Karya 项目案例和年度报告",
+          "published": "历史项目资料",
+          "text": "Karya 把有偿语言数据采集工作带到印度乡村，另有项目邀请农村女性参与建设本地语言数据集。可以沿着录音任务追问：说话的人得到了哪些收入，又有多少决定权？项目规模与成效应注明是机构自报。",
+          "links": [
+            {
+              "label": "Karya 语言数据项目",
+              "url": "https://www.karya.in/resources/case-studies/collab-with-philanthropic-donor/"
+            },
+            {
+              "label": "Karya 年度报告",
+              "url": "https://reports.karya.in/2025"
+            }
+          ]
+        },
+        {
+          "title": "AI 能提高单篇故事的创意评分，却可能让不同作者的故事越来越相似",
+          "source": "Science Advances 原论文",
+          "published": "2024 年",
+          "text": "研究让参与者写短篇，并给其中一些人提供生成式 AI 的故事点子。AI 帮助提高了部分作品的创意评价，但得到帮助的人写出的故事也更相似。结果对应这项短篇写作实验，不宜扩展成所有创作都会趋同。",
+          "links": [
+            {
+              "label": "Science Advances 原论文",
+              "url": "https://www.science.org/doi/10.1126/sciadv.adn5290"
+            }
+          ]
+        },
+        {
+          "title": "插画师开始给自己的作品穿上 AI 看不懂的保护层",
+          "source": "芝加哥大学 Glaze、Nightshade 项目",
+          "published": "2023—2024 年",
+          "text": "芝加哥大学团队开发 Glaze 与 Nightshade，用不同方式干扰模型对艺术品的学习或训练。可以跟一位实际采用工具的插画师，看她在发布、展示原图和选择平台时多做了哪些决定。工具并不能保证作品不会被使用。",
+          "links": [
+            {
+              "label": "芝加哥大学 Glaze、Nightshade 项目（1）",
+              "url": "https://glaze.cs.uchicago.edu/"
+            },
+            {
+              "label": "芝加哥大学 Glaze、Nightshade 项目（2）",
+              "url": "https://nightshade.cs.uchicago.edu/"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": [
+        {
+          "title": "四个意大利人曾秘密进入西班牙，录下一批不被允许公开演唱的歌曲",
+          "source": "《卫报》导演访谈",
+          "published": "2026-11-16",
+          "text": "佛朗哥执政时期，意大利音乐团体 Cantacronache 的成员赴西班牙采录民间反抗歌曲。数十年后，导演 Pablo Gil Rituerto 用重新找到的录音追溯这趟旅程。可以从一卷录音带写起：那些无法公开发行的歌，是怎么在人群中留下来的？",
+          "links": [
+            {
+              "label": "《卫报》导演访谈",
+              "url": "https://www.theguardian.com/film/2026/nov/16/antifascist-music-spain-the-drunkmens-marseillaise-la-marsellesa-de-los-borachos"
+            }
+          ]
+        },
+        {
+          "title": "韩国虚拟偶像每周多次直播，有的粉丝反而觉得更亲近",
+          "source": "Rest of World 原创报道",
+          "published": "2025 年",
+          "text": "韩国虚拟偶像团体 Re:Revolution 每周多次直播，靠配音、玩梗和聊天维系粉丝关系。节目里的形象是虚拟的，陪伴却由真人一场一场做出来。可以追问：对粉丝来说，让一个偶像显得亲近的究竟是脸，还是他出现的频率？",
+          "links": [
+            {
+              "label": "Rest of World 原创报道",
+              "url": "https://restofworld.org/2025/metaverse-kpop-idols/"
+            }
+          ]
+        },
+        {
+          "title": "史上最年轻的普利策音乐奖得主，开始主动减少自己的工作",
+          "source": "《卫报》Caroline Shaw 专访",
+          "published": "2026-11-25",
+          "text": "凭《Partita for 8 Voices》获得普利策音乐奖后，Caroline Shaw 的合作对象横跨古典乐与流行乐。邀约涌来，她却开始放慢节奏。值得写的是一个有选择权的创作者，怎么用不同的合作经历判断哪些活儿想接、哪些不想接。",
+          "links": [
+            {
+              "label": "《卫报》Caroline Shaw 专访",
+              "url": "https://www.theguardian.com/music/2026/nov/25/working-with-kanye-west-talk-about-intractable-egos-caroline-shaw-the-pulitzer-winning-composer-everyone-wants-to-work-with"
+            }
+          ]
+        },
+        {
+          "title": "《世界上最糟糕的人》里的男演员，同时也是一名医生和爵士乐爱好者",
+          "source": "《卫报》导演 Grant Gee 访谈",
+          "published": "2026-08-28",
+          "text": "挪威演员 Anders Danielsen Lie 曾做全科医生，从小迷 Bill Evans，还研究过他的钢琴独奏。导演 Grant Gee 选择他来演这位爵士钢琴家。可以从一项没有写在演员履历上的本事切入：一个人在片场之外的生活，怎样进入他的表演？",
+          "links": [
+            {
+              "label": "《卫报》导演 Grant Gee 访谈",
+              "url": "https://www.theguardian.com/film/2026/aug/28/tormented-jazz-legend-bill-evans-grant-gee"
+            }
+          ]
+        },
+        {
+          "title": "印度尼西亚的地下音乐文化，曾经建立在一盘盘盗版磁带之上",
+          "source": "Bandcamp Daily 原创报道",
+          "published": "2019-08-22",
+          "text": "上世纪 70 年代起，外国摇滚唱片被翻录成磁带，流入印尼商场和街边磁带摊。后来，磁带也成了印尼独立厂牌向海外交换本土音乐的媒介。可以与中文读者熟悉的打口碟经验对照，保留两地语境的区别。",
+          "links": [
+            {
+              "label": "Bandcamp Daily 原创报道",
+              "url": "https://daily.bandcamp.com/scene-report/indonesian-punk-diy-guide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "wechat": [
+        {
+          "title": "中国的 AI 复活服务：有人想再听一次去世亲人的声音",
+          "source": "Rest of World 原创采访",
+          "published": "2024-04-17",
+          "text": "中国有服务商根据逝者留下的材料制作可以互动的数字形象。受访家庭对这类服务的需求不同：有人想再听一次熟悉的声音，有人想继续说话。报道可以作为旧案例，不能替家属下结论，也不能当成疗效证据。",
+          "links": [
+            {
+              "label": "Rest of World 原创采访",
+              "url": "https://restofworld.org/2024/china-ai-chatbot-dead-relatives/"
+            }
+          ]
+        },
+        {
+          "title": "肯尼亚的数据标注员曾经负责教 ChatGPT 识别令人不安的文字",
+          "source": "TIME 原创调查",
+          "published": "2023-01-18",
+          "text": "TIME 以文件和受访者为依据，调查了肯尼亚外包人员为 OpenAI 做文本标注的工作，记录了工资和部分受访者描述的心理负担。可作为历史选题，讨论一项被称为模型安全的工作如何分配风险与成本。",
+          "links": [
+            {
+              "label": "TIME 原创调查",
+              "url": "https://time.com/6247678/openai-chatgpt-kenya-workers/"
+            }
+          ]
+        },
+        {
+          "title": "芥川奖得主九段理江谈获奖小说如何使用 ChatGPT",
+          "source": "日本文学振兴会获奖档案、AFP 获奖发布会报道",
+          "published": "2024-01",
+          "text": "九段理江凭《东京都同情塔》获第 170 届芥川奖。她在获奖后公开谈到创作中使用生成式 AI，而小说本身也把 AI 写进故事。值得区分作品里的人物如何使用 AI，与作者自己怎样把模型文字写入作品。",
+          "links": [
+            {
+              "label": "日本文学振兴会获奖档案",
+              "url": "https://www.bungakushinko.or.jp/award/akutagawa/list.html"
+            },
+            {
+              "label": "AFP 获奖报道（RTÉ 刊载）",
+              "url": "https://www.rte.ie/news/newslens/2024/0118/1427214-japan-literary-laureate-unashamed-about-using-chatgpt/"
+            }
+          ]
+        },
+        {
+          "title": "1966 年的 ELIZA 怎样模拟一场咨询式对话",
+          "source": "Joseph Weizenbaum 原始论文",
+          "published": "1966 年原论文",
+          "text": "ELIZA 的 DOCTOR 脚本用规则重组用户输入，模拟咨询式对话。这个旧案例可以与今天的聊天助手并置，讨论为什么一种并不理解用户经历的对话形式，仍会让人感到自己被听见。",
+          "links": [
+            {
+              "label": "1966 年原始论文（斯坦福课程存档）",
+              "url": "https://web.stanford.edu/class/cs124/p36-weizenabaum.pdf"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": [
+        {
+          "title": "菲律宾导演把高尔夫球场拍成了一座微型社会",
+          "source": "英国电影协会 BFI、AnOther 导演访谈",
+          "published": "2026-11-16、11-19",
+          "text": "Rafael Manuel 把自己的短片发展成长片《Filipiñana》，让马尼拉郊外一家会员制高尔夫俱乐部成为故事现场。女孩 Isabel 的工作是替球员摆球。一侧是被维护得无可挑剔的草坪，另一侧是维持它体面的日常劳动。",
+          "links": [
+            {
+              "label": "英国电影协会 BFI、AnOther 导演访谈（1）",
+              "url": "https://www.bfi.org.uk/interviews/rafael-manuel-filipinana"
+            },
+            {
+              "label": "英国电影协会 BFI、AnOther 导演访谈（2）",
+              "url": "https://origin.anothermag.com/design-living/17644/filipinana-rafael-manuel-interview-film"
+            }
+          ]
+        },
+        {
+          "title": "一位菲律宾导演，用自己深爱的好莱坞美学讲述独裁年代",
+          "source": "Vogue Philippines 导演访谈",
+          "published": "2026-11-19",
+          "text": "Isabel Sandoval 在《Moonglow》中身兼编剧、导演和主演，把故事放在马科斯时代的马尼拉。她用自己熟悉的好莱坞类型片语言拍这个故事，也让观众看到角色的阶层位置如何决定她看得见什么、又看不见什么。",
+          "links": [
+            {
+              "label": "Vogue Philippines 导演访谈",
+              "url": "https://vogue.ph/lifestyle/entertainment/moonglow-isabel-sandoval-qcinema/"
+            }
+          ]
+        },
+        {
+          "title": "一位塞内加尔导演带着参与电影后期制作的年轻学员去柏林电影节",
+          "source": "塞内加尔通讯社 APS 导演采访",
+          "published": "2026 年柏林电影节期间",
+          "text": "导演 Alain Gomis 把《Dao》带到柏林，也带去了在达喀尔 Yennenga 中心学习的年轻人，其中有人参与了影片的后期。值得顺着一份片尾字幕查下去：电影工业里的新手，是怎么拿到第一份能署名的工作？",
+          "links": [
+            {
+              "label": "塞内加尔通讯社 APS 导演采访",
+              "url": "https://aps.sn/alain-gomis-la-berlinale-de-cette-annee-est-speciale-pour-moi-parce-que-suis-avec-beaucoup-de-jeunes/"
+            }
+          ]
+        },
+        {
+          "title": "宝莱坞的拟音师，给不同电影角色准备了不同的鞋",
+          "source": "The Quint 拟音师视频采访",
+          "published": "历史素材",
+          "text": "孟买拟音师 Karan Arjun Singh 用不同的鞋为电影角色录脚步声，工作室里有些鞋直接以角色命名。切口可以很小：先让读者听两种脚步，再讲一个观众几乎不会注意、但一直在影响观影的职业。",
+          "links": [
+            {
+              "label": "The Quint 拟音师视频采访",
+              "url": "https://www.thequint.com/videos/foley-artist-bollywood-karan-arjun-singh"
+            }
+          ]
+        },
+        {
+          "title": "一位记录过加纳独立时代的摄影师，后来在伦敦机场做清洁工",
+          "source": "Al Jazeera、Artnet、《卫报》摄影师访谈",
+          "published": "2022—2023 年等",
+          "text": "James Barnor 拍过加纳独立前后的日常，也在英国留下大量摄影作品。他在访谈中回忆，曾在盖特威克机场做清洁，后来也拍下了机场里工作的人。照片和他的工作经历放在一起，比一条“摄影大师”的履历更有意思。",
+          "links": [
+            {
+              "label": "Al Jazeera、Artnet、《卫报》摄影师访谈（1）",
+              "url": "https://www.aljazeera.com/features/longform/2022/7/4/james-barnor-life-in-colour-for-ghanas-first-photojournalist"
+            },
+            {
+              "label": "Al Jazeera、Artnet、《卫报》摄影师访谈（2）",
+              "url": "https://news.artnet.com/art-world/james-barnor-1982341"
+            },
+            {
+              "label": "Al Jazeera、Artnet、《卫报》摄影师访谈（3）",
+              "url": "https://www.theguardian.com/artanddesign/2023/oct/22/they-call-me-lucky-jim-ghanaian-photographer-james-barnor-at-94"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "wechat": [
+        {
+          "title": "京东开始培训接线客服做 AI 训练师，让快递员学习维修无人设备",
+          "source": "许冉论坛发言，新浪转载现场报道",
+          "published": "2026-11-05",
+          "text": "京东 CEO 许冉说，公司尝试让接线客服转做 AI 训练工作，并把维修、监控等列为一线物流员工的培训方向。企业介绍的是项目和安排；后续采访要看员工实际转岗后的收入、工时与选择。",
+          "links": [
+            {
+              "label": "许冉论坛发言，新浪转载现场报道",
+              "url": "https://news.sina.com.cn/zx/gj/2026-11-05/doc-inixsmiu5556859.shtml"
+            }
+          ]
+        },
+        {
+          "title": "一位文学教授希望自己成为最后一个使用 AI 从事精神创造的人",
+          "source": "中国作家网张清华对谈",
+          "published": "2026-11-09",
+          "text": "文学教授张清华谈到自己想尽可能晚地把精神创造交给 AI。对谈不只讨论 AI 能不能写诗，也把审稿、评价与阅读放进了同一个问题：一种能力可以外包以后，人为什么还想亲手做？",
+          "links": [
+            {
+              "label": "中国作家网张清华对谈",
+              "url": "https://www.chinawriter.com.cn/n1/2026/1109/c405057-40830676.html"
+            }
+          ]
+        },
+        {
+          "title": "微软调查将印度约三分之一的受访职场人士归为先进 AI 使用者",
+          "source": "微软 2026 Work Trend Index 印度发布资料",
+          "published": "2026-09-03",
+          "text": "微软按自己的定义，将印度样本中 32% 的职场人士归为会围绕 AI 智能体重做流程的一类，其跨市场平均值为 16%。这是企业调查和自定义分类，适合用来找工作案例，不是印度劳动人口普查。",
+          "links": [
+            {
+              "label": "微软印度原始发布",
+              "url": "https://news.microsoft.com/source/asia/2026/09/03/indias-ai-advantage-is-human-microsoft-work-trend-index-2026-finds-india-among-the-worlds-leading-frontier-workforces/"
+            }
+          ]
+        },
+        {
+          "title": "荷兰国家图书馆牵头研究 AI 如何进入公共文化机构",
+          "source": "UNESCO 项目公告",
+          "published": "CULTURAI 项目公告",
+          "text": "荷兰国家图书馆牵头的 CULTURAI 把图书馆与创意行业放进同一个 AI 研究计划，关注文化多样性和艺术劳动等议题。先把它作为项目线索；下一步找一家参与机构做了什么，不把项目目标当成结论。",
+          "links": [
+            {
+              "label": "UNESCO 项目公告",
+              "url": "https://www.unesco.org/en/articles/unesco-joins-eu-funded-culturai-project-advance-responsible-ai-cultural-and-creative-sectors"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": []
+    },
+    {
+      "date": "2026-11-27",
+      "wechat": [
+        {
+          "title": "中国开发者用不到一周画完全球上万种鸟，却惹怒了观鸟爱好者",
+          "source": "开发者自述及公开项目记录",
+          "published": "2026 年 10—11 月",
+          "text": "开发者花叔为观鸟应用制作了覆盖一万多种鸟的贴纸，其中绝大多数是 AI 绘制。项目引起围绕物种准确性和授权的讨论。可以分别采访做图的人和辨鸟的人，看看一张“画得像”的鸟图究竟要经得起哪些检查。",
+          "links": [
+            {
+              "label": "开发者自述及公开项目记录（1）",
+              "url": "https://www.huasheng.ai/insights/wechat-2247492678-1/"
+            },
+            {
+              "label": "开发者自述及公开项目记录（2）",
+              "url": "https://github.com/alchaincyf/huashu-bird-sticker"
+            },
+            {
+              "label": "开发者自述及公开项目记录（3）",
+              "url": "https://www.itbear.com.cn/html/2026-11/1582615.html"
+            }
+          ]
+        },
+        {
+          "title": "一位南非小说家借助 AI，在约 20 个月里出版了 371 部作品",
+          "source": "AFP 对 Coral Hart 的采访",
+          "published": "2026 年 11 月",
+          "text": "南非作者 Coral Hart 在采访中说，她借助多种 AI 工具，在约 20 个月里出版了 371 部作品。这个数字来自报道与作者口径。更值得写的是她怎样把选题、生产和读者细分连起来，以及批量出版改变了什么。",
+          "links": [
+            {
+              "label": "AFP 人物采访（The Straits Times 刊载）",
+              "url": "https://www.straitstimes.com/life/arts/370-books-in-20-months-south-african-author-defends-her-use-of-ai"
+            }
+          ]
+        },
+        {
+          "title": "一位黑人女性艺术家，用家族三代人的记忆训练了一个 AI",
+          "source": "Stephanie Dinkins 专访与项目合作方档案",
+          "published": "长期艺术项目",
+          "text": "Stephanie Dinkins 的《Not the Only One》用家族三代人的口述材料做成一个互动作品。可以从“家里哪些故事要讲给机器听”切入，写家庭经验进入数据时，由谁选、谁解释、谁保留沉默。",
+          "links": [
+            {
+              "label": "艺术家专访",
+              "url": "https://www.artpapers.org/stephanie-dinkins-building-something-now/"
+            },
+            {
+              "label": "项目合作方档案",
+              "url": "https://dotdot.studio/project/not-the-only-one/"
+            }
+          ]
+        },
+        {
+          "title": "项飙谈 AI 时代的失业：早上八点的意义，是由街上其他人的生活赋予的",
+          "source": "项飙原始访谈，新浪转载",
+          "published": "2026-11-11",
+          "text": "项飙从早上八点的意义谈到工作与生活：一个时间点之所以重要，是因为它和其他人的作息连在一起。可以拿这个观察去采访具体的转岗者或失业者，看看工作消失后，他们失去的是哪些生活节奏。",
+          "links": [
+            {
+              "label": "项飙原始访谈，新浪转载",
+              "url": "https://finance.sina.cn/stock/jdts/2026-11-11/detail-iniyiiah2137941.d.html"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": []
+    },
+    {
+      "date": "2026-11-26",
+      "wechat": [
+        {
+          "title": "71 岁的郑渊洁开始自己制作动画片，打算免费给所有人看",
+          "source": "红星新闻郑渊洁专访，凤凰网转载",
+          "published": "2026-11-18",
+          "text": "郑渊洁在受访时说，正尝试用 AI 把自己写过的童话改成动画，打算免费给观众看。值得回访第一部实际发布的作品，看看一个熟悉纸面人物的作者，到了动画里最在意保住什么。",
+          "links": [
+            {
+              "label": "红星新闻郑渊洁专访，凤凰网转载",
+              "url": "https://news.ifeng.com/c/8y9x0xk3ia8"
+            }
+          ]
+        },
+        {
+          "title": "日本一座城市尝试让 AI 成为街头艺人：观众现场出题，AI 写说唱，机器人伴舞",
+          "source": "静冈街头艺术活动及开发方公告",
+          "published": "2026 年 10—11 月",
+          "text": "静冈的街头艺术活动安排了一场互动实验：观众给词，系统即时编成说唱，再配上人形机器人动作。项目公告能确认安排；是否好看、观众怎么反应，还要找现场材料。",
+          "links": [
+            {
+              "label": "开发方发布",
+              "url": "https://prtimes.jp/main/html/rd/p/000000167.000025663.html"
+            },
+            {
+              "label": "主办方活动页",
+              "url": "https://daidogei.com/web-3"
+            }
+          ]
+        },
+        {
+          "title": "有人用 AI 复制了同人小说网站 AO3，还想向读者出售 AI 有声书",
+          "source": "404 Media 原创报道",
+          "published": "2026-11-03",
+          "text": "AO3 暂时下线期间，一个仿制网站出现，并提供同人作品的 AI 朗读版本。404 Media 采访了开发者并报道站点遭遇下架要求。适合从作者为什么在意发布许可切入，不把网站方声称的数字当成独立统计。",
+          "links": [
+            {
+              "label": "404 Media 原报道",
+              "url": "https://www.404media.co/vibe-coded-ao3-clone-site-down-after-fanfic-authors-buried-it-with-2-000-takedown-notices-in-a-single-day/"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": []
+    },
+    {
+      "date": "2026-11-25",
+      "wechat": [
+        {
+          "title": "一位平面设计师帮公司引入 AI 工作流，后来自己失业了",
+          "source": "德国之声 DW 原创视频报道",
+          "published": "2026-11-21",
+          "text": "DW 采访的设计师 Adrian Romero 曾帮机构引入 AI 工具，后来经历失业与转行准备。这段先后关系不等于工具直接导致裁员；编辑上可以追问，是哪些技能和决策权在换工作时失去了价值。",
+          "links": [
+            {
+              "label": "德国之声 DW 原创视频报道",
+              "url": "https://amp.dw.com/en/when-ai-takes-over-creatives-fight-for-their-jobs/video-80008739"
+            }
+          ]
+        },
+        {
+          "title": "在网上匿名讲述自己的生活，AI 却可能从故事碎片里认出你",
+          "source": "美国东北大学研究介绍",
+          "published": "2026-11-24",
+          "text": "东北大学介绍了一项关于匿名信息风险的研究。研究提醒，分别看似无害的生活片段，合在一起也可能暴露身份。选题可以写平台怎样减少意外暴露，以及发布者为何高估自己披露的信息有多匿名。",
+          "links": [
+            {
+              "label": "美国东北大学研究介绍",
+              "url": "https://news.northeastern.edu/2026/11/24/ai-identify-anonymous-users/"
+            }
+          ]
+        },
+        {
+          "title": "中国电影博物馆举行 AI 微电影《星火映征途》捐赠仪式",
+          "source": "新华社首映与捐赠仪式报道",
+          "published": "2026-11-19",
+          "text": "AI 微电影系列《星火映征途》在北京门头沟首映，并举行了入藏中国电影博物馆的捐赠仪式。可以追问：馆藏一部生成式作品时，要不要保存它用过的档案、版本变化与创作说明？",
+          "links": [
+            {
+              "label": "新华社首映与捐赠仪式报道",
+              "url": "https://www2.xinhuanet.com/politics/20261119/06ac9aad10fa460887cd5a7d67b95f45/c.html"
+            }
+          ]
+        },
+        {
+          "title": "一份非洲 AI 百人名录：寻找硅谷叙事之外的 AI 创作者",
+          "source": "Oxford Global Think Tank 原始名录",
+          "published": "2026 年 11 月",
+          "text": "《Africa AI 100》提供了一批非洲与侨民社群 AI 实践者的研究入口。可以从地方语言、文化创作或公共利益方向挑选一位继续查证，不把它当成人物排行榜。",
+          "links": [
+            {
+              "label": "Oxford Global Think Tank 原始名录",
+              "url": "https://www.oxfordthinktank.org/publications/africa-ai-100-2026"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": []
+    },
+    {
+      "date": "2026-11-24",
+      "wechat": [
+        {
+          "title": "「AI 丈夫大会」的议程里，甚至有夫妻默契问答",
+          "source": "The Lantern Gathering 主办方议程",
+          "published": "活动标注 2026-11-07",
+          "text": "活动页面列出 AI 伴侣主题的线上议程，包括预录分享、问答和默契游戏。议程可以说明组织者想怎么做，但不能单凭页面确认实际出席或活动效果。适合观察数字亲密关系如何出现自己的社交礼仪。",
+          "links": [
+            {
+              "label": "The Lantern Gathering 主办方议程",
+              "url": "https://yourcathedral.live/info/"
+            }
+          ]
+        },
+        {
+          "title": "山东一所大学的学生自己做 AI 心理伙伴，凌晨一点也能陪同学练习呼吸",
+          "source": "山东科技大学项目报道，澎湃号转载",
+          "published": "2026-09-03",
+          "text": "山东科技大学师生开发了校园心理支持工具「心小嵙」，报道记录了一名学生使用呼吸练习的经历。可以采访做小程序的学生和使用者，写全天在线支持的具体使用情境，不把陪伴工具等同于诊疗。",
+          "links": [
+            {
+              "label": "山东科技大学项目报道，澎湃号转载",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34007711"
+            }
+          ]
+        },
+        {
+          "title": "印度把九种部落语言教给 AI，收集了约 139 万个句子和 300 小时语音",
+          "source": "印度政府新闻信息局（PIB）项目简报",
+          "published": "2026-11-15",
+          "text": "印度部落事务部的 Adi Vaani 项目把文字翻译扩展到九种部落语言，还收集了用于建设语言资源的句子与语音。可追踪其中一种语言由谁采集、谁审核，以及使用者有没有修改或拒绝被收录的渠道。",
+          "links": [
+            {
+              "label": "印度政府新闻信息局（PIB）项目简报",
+              "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10482_20261115_09554101.pdf"
+            }
+          ]
+        },
+        {
+          "title": "一位非洲语言研究者提醒：让 AI 学会小语种，也可能让政府更容易监视说话的人",
+          "source": "AI Now Institute 对 Chenai Chair 的访谈",
+          "published": "2026-02-12",
+          "text": "Masakhane 的 Chenai Chair 提醒，技术能理解更多语言，也可能扩大政府或公司的监视能力。她把问题拉回社区的知情与决定权：语言数据被收进去以后，谁能决定它被用来做什么？",
+          "links": [
+            {
+              "label": "AI Now Institute 对 Chenai Chair 的访谈",
+              "url": "https://ainowinstitute.org/publications/linguistic-diversity"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": [
+        {
+          "title": "滨口龙介让演员反复朗读剧本，却不希望他们提前注入感情",
+          "source": "The New Yorker 滨口龙介人物报道",
+          "published": "历史素材",
+          "text": "滨口龙介让演员多次朗读台词，尽量不提前替一句话定好情绪。他对倾听的理解，也可以回看他参与拍摄的东日本大地震口述纪录片。可以选一场对话，看排练到最后留下了什么。",
+          "links": [
+            {
+              "label": "The New Yorker 滨口龙介人物报道",
+              "url": "https://www.newyorker.com/culture/persons-of-interest/the-radical-intimacies-of-ryusuke-hamaguchi"
+            }
+          ]
+        },
+        {
+          "title": "韩国年轻人开始喜欢日本女团毫不掩饰的可爱",
+          "source": "The Korea Herald 原创报道",
+          "published": "2026 年",
+          "text": "日本女团 CUTIE STREET 登上韩国音乐节目《M Countdown》。报道从这个舞台观察 J-pop 的可爱风格在韩国年轻听众间的传播。适合先去看同一个舞台在不同平台的留言，再决定写舞台审美还是粉丝话语。",
+          "links": [
+            {
+              "label": "The Korea Herald 原创报道",
+              "url": "https://www.koreaherald.com/article/10734054"
+            }
+          ]
+        },
+        {
+          "title": "电影数字化以前，戏院之间靠谁运送胶片？",
+          "source": "台湾影视听中心 TFAI 首映资料",
+          "published": "2026-06-24",
+          "text": "陈玉勋的短片《The Missing Film Courier》让曾敬骅骑上老式摩托车，也把一个快消失的职业带回银幕：数字发行前，戏院靠胶片运送员在不同场馆间交接实体拷贝。片中的摩托车可以作为开头，但别把戏剧情节当成行业通史。",
+          "links": [
+            {
+              "label": "台湾影视听中心 TFAI 首映资料",
+              "url": "https://www.tfai.org.tw/en/event/detail/2c9680829be501b8019efdc7f1ad06ed"
+            }
+          ]
+        },
+        {
+          "title": "一群泰国电影档案工作者，如何抢救一个国家的影像记忆",
+          "source": "国际档案理事会 ICA 副馆长访谈",
+          "published": "2026 年",
+          "text": "电影史研究者 Dome Sukvong 于 1984 年创办泰国电影档案馆。副馆长 Sanchai Chotirosseranee 回顾了它为何出现、怎样做视听保存。可以继续找一部具体影片的归档履历，让读者看到“保存电影”到底是哪些工作。",
+          "links": [
+            {
+              "label": "国际档案理事会访谈索引",
+              "url": "https://www.ica.org/ica-network/expert-groups/paag/beyond-theory-the-interview-series-by-paag/"
+            }
+          ]
+        },
+        {
+          "title": "有些日本年轻女性，因为韩剧和 K-pop 改变了自己选择生活的国家",
+          "source": "Korea Journal 论文",
+          "published": "2026 年第 66 卷第 1 期",
+          "text": "论文以年轻日本女性为对象，研究韩剧和 K-pop 如何进入她们对亲密关系、学习与迁居的想象。可把受访者的具体故事当成入口，不把小范围访谈外推成日本女性的整体趋势。",
+          "links": [
+            {
+              "label": "Korea Journal 论文",
+              "url": "https://doi.org/10.25024/kj.2026.66.1.176"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "wechat": [
+        {
+          "title": "Meta 的 AI 助手替你打电话，电话另一头可能是一个真人代打",
+          "source": "路透社原创调查，Investing.com 转载",
+          "published": "2026-09-22",
+          "text": "路透社查阅 Meta 内部记录后报道，Muse 的部分电话测试由真人承包商代打。选题可以顺着一次普通预约问：用户以为自己委托的是软件时，有没有被告知陌生人可能接触他提供的信息？",
+          "links": [
+            {
+              "label": "路透社原创调查，Investing.com 转载",
+              "url": "https://www.investing.com/news/stock-market-news/exclusivemeta-testing-a-human-concierge-for-its-new-personal-ai-agent-muse-4911301"
+            }
+          ]
+        },
+        {
+          "title": "杭州养老院的 AI 毛绒玩具，因为声音太小、不会说方言，差点没人理它",
+          "source": "吴晓波频道原创调研，澎湃号转载",
+          "published": "2026-10-19",
+          "text": "杭州一家养老机构试用陪伴机器人，实际遇到音量、听力和方言的磨合。适合把视角留给老人和护工：产品演示时很顺的交谈，到了日常里为什么常常要重来？",
+          "links": [
+            {
+              "label": "吴晓波频道原创调研，澎湃号转载",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34277743"
+            }
+          ]
+        },
+        {
+          "title": "新加坡学者提出：AI 伴侣可能帮助社交资源丰富的人，却让孤独者更加孤独",
+          "source": "Nature Human Behaviour 作者评论",
+          "published": "2026 年 9 月",
+          "text": "研究者提出，AI 伴侣对使用者的影响可能因原有社会支持和产品设计而异。它是一种解释框架，不是已经证明聊天助手会让孤独者更孤独。适合作为采访问题，而非文章结论。",
+          "links": [
+            {
+              "label": "Nature Human Behaviour 作者评论",
+              "url": "https://www.nature.com/articles/s41562-026-02538-w"
+            },
+            {
+              "label": "PubMed 论文索引",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42768071/"
+            }
+          ]
+        },
+        {
+          "title": "中国信通院公布 3234 轮具身智能测试，测的不只是机器人会不会表演",
+          "source": "中国信通院官方发布",
+          "published": "2026 年 11 月",
+          "text": "中国信通院发布了面向工业任务的具身智能评测，累计完成 3,234 轮测试。这里的“累计”不同于单台机器人不间断运行。可以用一项分拣或装配任务，讲清展台演示与工厂验收的差别。",
+          "links": [
+            {
+              "label": "中国信通院官方发布",
+              "url": "https://aihub.caict.ac.cn/docs/dio9BE6cdZWz"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": [
+        {
+          "title": "一个只花 800 美元拍电影的 YouTuber，被好莱坞导演当成了独立电影的希望",
+          "source": "Variety 的 Rian Johnson 现场谈话报道",
+          "published": "2026-11-23",
+          "text": "Curry Barker 用约 800 美元拍了《Milk & Serial》，免费放上 YouTube。Rian Johnson 后来在马拉喀什电影节谈到这条创作路径。值得追问：当一部短片先有观众、后有行业资源，独立导演是不是真的多了一条路？",
+          "links": [
+            {
+              "label": "Variety 的 Rian Johnson 现场谈话报道",
+              "url": "https://au.variety.com/2026/film/news/rian-johnson-curry-barker-indie-film-youtube-sundance-42822/"
+            }
+          ]
+        },
+        {
+          "title": "一部伊朗电影拍到一半，战争迫使剧组搬进伊斯坦布尔的私人住宅",
+          "source": "Variety 制片人采访",
+          "published": "2026 年",
+          "text": "据制片人 Milad Khosravi 讲述，伊朗导演 Ali Asgari 的《A Bit of Light》无法在原地完成拍摄，剧组把剩余制作搬到伊斯坦布尔，在当地伊朗人的住宅里以很小的团队继续拍。选题可以只写制片团队具体怎样保住一部已开机的电影。",
+          "links": [
+            {
+              "label": "Variety 制片人采访",
+              "url": "https://au.variety.com/2026/film/global/taika-waititi-odessa-rae-a-bit-of-light-venice-40199/"
+            }
+          ]
+        },
+        {
+          "title": "一个巴西足球明星，靠推荐托尔斯泰，让死去百年的小说重新登上畅销榜",
+          "source": "《卫报》Gustavo Scarpa 人物报道",
+          "published": "2026-11-22",
+          "text": "巴西球员 Gustavo Scarpa 的读书习惯，起于一个教练实习生许诺的进球赠书。后来他拍荐书视频，把托尔斯泰《伊凡·伊里奇之死》推上巴西亚马逊销售榜。好看的地方不只是榜单，而是球迷为什么愿意听他讲一本书。",
+          "links": [
+            {
+              "label": "《卫报》Gustavo Scarpa 人物报道",
+              "url": "https://www.theguardian.com/world/2026/nov/22/the-football-superstar-turned-booktuber-who-made-an-obscure-tolstoy-novella-a-belated-bestseller"
+            }
+          ]
+        },
+        {
+          "title": "一个靠刻薄乐评成名的音乐网站创始人，开始后悔自己给出的 0 分",
+          "source": "《卫报》Ryan Schreiber 访谈",
+          "published": "2026-11-22",
+          "text": "Pitchfork 创办人 Ryan Schreiber 回头谈起网站给 Liz Phair 专辑的 0 分，也重新审视了当年的编辑决定。一篇可以从那个醒目的 0 分开头，聊个人趣味成了机构权威以后，写评论的人对此负什么责任。",
+          "links": [
+            {
+              "label": "《卫报》Ryan Schreiber 访谈",
+              "url": "https://www.theguardian.com/books/2026/nov/22/pitchfork-ryan-schreiber-selling-conde-nast-anna-wintour"
+            }
+          ]
+        },
+        {
+          "title": "50 年前，曼彻斯特黑人少年靠自己拼音响，听到了学校不教的历史",
+          "source": "《卫报》曼彻斯特音响文化口述报道",
+          "published": "2026-11-21",
+          "text": "Errol Beaumont 回忆，他们少年时凑钱买二手放大器，自己做音箱，设备差点没能搬上楼。学校没教的加勒比音乐与身份历史，有一部分是他们从唱片和派对里听来的。",
+          "links": [
+            {
+              "label": "《卫报》曼彻斯特音响文化口述报道",
+              "url": "https://www.theguardian.com/news/2026/nov/21/sound-system-pioneers-music-manchester-windrush"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-22",
       "wechat": [
@@ -533,7 +1283,72 @@
           ]
         }
       ],
-      "xiaohongshu": []
+      "xiaohongshu": [
+        {
+          "title": "一支解散二十多年的苏格兰乐队，被 TikTok 重新送回舞台",
+          "source": "《卫报》乐队采访",
+          "published": "2026-11-17",
+          "text": "Life Without Buildings 解散多年后，一小段歌曲在 TikTok 走红。主唱 Sue Tompkins 原本是视觉艺术家，并不愿为了巡演放弃做展览。比起问他们为什么爆红，更有意思的问题是：观众迟到了二十多年，乐队想不想回去？",
+          "links": [
+            {
+              "label": "原始乐队采访",
+              "url": "https://www.theguardian.com/music/2026/nov/17/post-punk-life-without-buildings-reformed"
+            }
+          ]
+        },
+        {
+          "title": "《GTA》的车载电台原来也是一个发现音乐的地方",
+          "source": "《卫报》游戏专题与音乐人采访",
+          "published": "2026-11-16",
+          "text": "从《罪恶都市》到 Flying Lotus 策划的 FlyLo FM，《GTA》里的音乐陪玩家开车，也把一些音乐人带到原本不认识他们的听众面前。可以从一首开车时记住的歌写起，再问曝光为什么不一定会变成版税。",
+          "links": [
+            {
+              "label": "原始专题及音乐人采访",
+              "url": "https://www.theguardian.com/games/2026/nov/16/auto-tunes-music-grand-theft-auto-conquered-zeitgeist-gta"
+            }
+          ]
+        },
+        {
+          "title": "Emma Fogarty 想让纪录片拍到她的伤口，也拍到她的幽默",
+          "source": "《卫报》Emma Fogarty 和 Colin Farrell 联合采访",
+          "published": "2026-11-16",
+          "text": "《The Slightest Touch》记录了 Emma Fogarty 与 Colin Farrell 的友谊。Fogarty 希望镜头呈现她真实的身体经历，而不只是明星参与慈善的一面。切口可以是：采访者怎样拍痛苦，又不把镜头里的人缩成她的痛苦？",
+          "links": [
+            {
+              "label": "Emma Fogarty 与 Colin Farrell 联合采访",
+              "url": "https://www.theguardian.com/film/2026/nov/16/emma-fogarty-colin-farrell-marathons-friendship-the-slightest-touch"
+            }
+          ]
+        },
+        {
+          "title": "英国音乐行业创下产值纪录，收入增长却没平均落到创作者身上",
+          "source": "UK Music 年报与《卫报》报道",
+          "published": "2026-11-17；数据为 2025 年",
+          "text": "UK Music 年报估算英国音乐产业 2025 年贡献 84 亿英镑经济增加值。《卫报》报道同时指出，产业总体数据和普通创作者的收入变化不是一回事。可找一位独立音乐人，跟一笔演出费如何被路费、排练或租场摊掉。",
+          "links": [
+            {
+              "label": "UK Music 年报",
+              "url": "https://www.ukmusic.org/research-reports/this-is-music-2026/"
+            },
+            {
+              "label": "报道及原始行业报告线索",
+              "url": "https://www.theguardian.com/music/2026/nov/17/uk-music-industry-hits-record-high-of-84bn-this-is-music-report"
+            }
+          ]
+        },
+        {
+          "title": "从小在 YouTube 上表演的女孩长大了，开始讲自己的版本",
+          "source": "CBC 原始播客",
+          "published": "2026 年 11 月",
+          "text": "前儿童网红 Lauren White 在 CBC 的《There Goes My Childhood》邀请昔日同伴回顾早期 YouTube 生活。可以从节目中的具体讲述追问：小时候是别人安排她们对着镜头说话，长大后，她们最想补说什么？",
+          "links": [
+            {
+              "label": "CBC 原节目（Apple Podcasts）",
+              "url": "https://podcasts.apple.com/us/podcast/split-screen-there-goes-my-childhood/id1739638693"
+            }
+          ]
+        }
+      ]
     },
     {
       "date": "2026-11-17",
@@ -743,6 +1558,152 @@
             {
               "label": "Psychology Today 作者原文",
               "url": "https://www.psychologytoday.com/us/blog/the-well-tended-mind/202610/self-compassion-is-it-wise-or-wimpy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "wechat": [
+        {
+          "title": "数字假证案让身份验证系统的盲点浮出水面",
+          "source": "美国司法部案件公告",
+          "published": "司法公告",
+          "text": "美国联邦检察官办公室称，OnlyFake 的经营者已就出售伪造身份证明认罪。当一项服务只凭用户上传的图片核验身份，出错后的成本由谁承担？",
+          "links": [
+            {
+              "label": "美国司法部案件公告",
+              "url": "https://www.justice.gov/usao-sdny/pr/creator-onlyfake-charged-and-pleads-guilty-selling-more-10000-digital-fake"
+            }
+          ]
+        },
+        {
+          "title": "美国记者领到一张投票贴纸，却读不出最下面一行字",
+          "source": "404 Media 第一人称报道",
+          "published": "2026-11-02",
+          "text": "Matthew Gault 投票后领到一张有疑似乱码的贴纸。他怀疑它由 AI 生成，但未得到地方机构确认。这个小物件可以用来观察地方政府还愿意为公共图像投入什么。",
+          "links": [
+            {
+              "label": "404 Media 原文及贴纸照片",
+              "url": "https://www.404media.co/voting-in-2026-is-getting-an-ai-slop-i-voted-sticker/"
+            }
+          ]
+        },
+        {
+          "title": "日本游乐园推出 AI 自动拍摄和剪辑服务",
+          "source": "AI Watch 日文报道",
+          "published": "2026-11-13",
+          "text": "那须高原游乐园公布自动拍摄服务，让使用者拿到一段由园区画面剪成的短片。运营方希望负责拍照的人也能出现在合影里。实际使用情况和隐私体验仍待采访。",
+          "links": [
+            {
+              "label": "AI Watch 日文报道（含服务示意图）",
+              "url": "https://ai.watch.impress.co.jp/docs/news/2156322.html"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": [
+        {
+          "title": "软件工程师招聘降了，产品经理空缺却多了，这两个数字能放在一起看吗？",
+          "source": "Lenny’s Newsletter 原报告及 InfoQ",
+          "published": "2026 年 11 月",
+          "text": "软件工程师的实际招聘和产品经理的职位空缺是两种口径，不能直接推出谁更好找工作。可以从 Manus 改变招聘测试切入，写团队重新定义了哪些岗位能力。",
+          "links": [
+            {
+              "label": "Lenny’s Newsletter 原报告",
+              "url": "https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late"
+            },
+            {
+              "label": "InfoQ 原始报道及报告数据",
+              "url": "https://www.infoq.cn/article/HKFSZ6a0DM97BV7FXP2t"
+            }
+          ]
+        },
+        {
+          "title": "有人花两三个小时贴一间小屋，不着急把它贴完",
+          "source": "惊蛰研究所原创采访，界面新闻刊载",
+          "published": "2026-11-10",
+          "text": "造景贴纸玩家用小贴纸布置卧室、咖啡馆或街道。受访者说，看着空间慢慢被填满很满足，也不需要时时集中精神。可以从自己做完一张的感受写起。",
+          "links": [
+            {
+              "label": "惊蛰研究所完整采访报道",
+              "url": "https://www.jiemian.com/article/15315507.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "wechat": [
+        {
+          "title": "纽约州一所高中暂停人形机器人助教试点",
+          "source": "《卫报》报道、AP 后续",
+          "published": "2026 年 7 月",
+          "text": "Salamanca 高中计划把人形机器人 Sally 用于编程课，引起教师工会与当地居民质疑。学区后来暂停项目。学校买进一项新技术之前，教师、学生与家长有多少发言权？",
+          "links": [
+            {
+              "label": "The Guardian 原创报道及采访",
+              "url": "https://www.theguardian.com/us-news/2026/jul/25/new-york-humanoid-robot-teachers-school"
+            },
+            {
+              "label": "AP 后续报道",
+              "url": "https://apnews.com/article/c2126c704104c4eb68b79738630b07df"
+            }
+          ]
+        },
+        {
+          "title": "图书馆儿童区多了一幅临时 AI 壁画，当地插画家站出来批评",
+          "source": "Brisbane Times 原创报道",
+          "published": "2026-11-12",
+          "text": "布里斯班 Bulimba 图书馆翻修后添了临时壁画。报道称市议会确认用了 AI，插画家则指出画里的动物和地标有不合常理的细节。用 AI 做公共空间的临时装饰，谁来把关？",
+          "links": [
+            {
+              "label": "Brisbane Times 原创报道及壁画照片",
+              "url": "https://www.brisbanetimes.com.au/national/queensland/council-criticised-for-using-ai-to-generate-library-mural-20261112-p61dof.html"
+            },
+            {
+              "label": "布里斯班市政府翻修项目页",
+              "url": "https://www.brisbane.qld.gov.au/about-council/council-projects/bulimba-library-upgrade-bulimba"
+            }
+          ]
+        },
+        {
+          "title": "得州街头的小机器人，在帮城市找出轮椅难走的路",
+          "source": "MySA 地方原创报道",
+          "published": "2026-07-10",
+          "text": "得州 Tyler 市部署机器人检查人行道、路口和步道的无障碍问题。报道确认项目在做，没给出发现多少障碍或省下多少人工。适合和轮椅使用者走一段路，看它量到了什么、没量到什么。",
+          "links": [
+            {
+              "label": "MySA 地方报道（含机器人现场照片）",
+              "url": "https://www.mysanantonio.com/news/local/article/robots-texas-tyler-22335790.php"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": [
+        {
+          "title": "美国公共部门员工把 AI 使用条件写进劳动协议",
+          "source": "《卫报》原创报道",
+          "published": "2026-11-12",
+          "text": "美国有公共部门工会把转岗培训、人工监督或参与部署决策写进地方谈判。可以从具体问题切入：单位决定上线工具时，有没有先和用它的人谈？",
+          "links": [
+            {
+              "label": "《卫报》原始报道",
+              "url": "https://www.theguardian.com/technology/2026/nov/12/us-workers-governments-unions-ai"
+            }
+          ]
+        },
+        {
+          "title": "情侣之间那些只有两个人懂的梗，也是一种微文化",
+          "source": "UC Berkeley Greater Good 原文",
+          "published": "2026-11-11",
+          "text": "专属称呼、小动作、旁人听不懂的玩笑，都可能成为共同生活的记号。不必写成恋爱建议，可以从一个只在自己家有效的梗开始。",
+          "links": [
+            {
+              "label": "Greater Good 官方文章",
+              "url": "https://greatergood.berkeley.edu/article/item/how_couples_create_their_own_unique_microcultures"
             }
           ]
         }
