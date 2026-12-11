@@ -138,14 +138,6 @@
           "text": "调查显示，91% 的高管认为 AI 让一线工作更轻松，但 49% 的一线员工认为 AI 增加了工作量；Z 世代一线员工中，58% 表示考虑因 AI 让工作变差而离职。另有 59% 说公司从未询问 AI 对他们的影响。",
           "maturity": "编译潜力高",
           "links": []
-        },
-        {
-          "title": "加州要求大型企业在裁员通知中说明 AI 是否替代了岗位",
-          "source": "KQED｜Rachael Myrow",
-          "published": "2026-12-09；新规将于 2027-01-01 生效",
-          "text": "加州新规要求达到一定规模的企业在大规模裁员通知中说明 AI 或自动化是否构成重要原因，并指出被替代的岗位。报道同时提到纽约此前要求披露相关信息，但 2025 年提交的 160 多份通知中没有企业填报 AI。可继续观察披露规则能否改变企业对自动化裁员的说明方式。",
-          "maturity": "值得继续挖掘",
-          "links": []
         }
       ],
       "xiaohongshu": [
@@ -215,18 +207,6 @@
       "date": "2026-12-08",
       "wechat": [
         {
-          "title": "一份研究报告把创意行业的零工化与 AI、流媒体带来的收入变化放在一起讨论",
-          "source": "国际劳工组织｜媒体与文化行业劳动观察",
-          "published": "2026-11-17；报告讨论录制媒体与现场演出行业",
-          "text": "ILO 指出，内容在平台上持续产生价值，并不意味着创作者能稳定获得收入；合同决定后续使用是否获准、是否产生额外报酬。AI 又增加了声音、表演数字重制等新问题。适合继续追踪具体合同案例。",
-          "links": [
-            {
-              "label": "ILO 原始分析",
-              "url": "https://www.ilo.org/resource/article/who-shares-value-ai-streaming-and-decent-work-media-and-culture"
-            }
-          ]
-        },
-        {
           "title": "全球工会组织要求给职场 AI 加上劳动保护：不能让算法直接决定谁被解雇",
           "source": "《卫报》｜Michael Sainato；国际工会联合会报告",
           "published": "2026-12-08；报告于当日发布",
@@ -248,7 +228,12 @@
           "published": "2026-12-08；调查涉及 1,342 名英国 HR 从业者和企业负责人",
           "text": "CIPD 调查显示，84% 的组织以某种形式使用 AI，但只有 7% 将其纳入运营和战略；在真正进行战略整合的企业中，82% 正在重新设计岗位，84% 制定了技能再培训计划。值得继续追问：多数公司所谓的“采用 AI”，究竟只是员工自行试用，还是改变了组织工作方式？",
           "maturity": "值得继续挖掘",
-          "links": []
+          "links": [
+            {
+              "label": "People Management 原始报道",
+              "url": "https://www.peoplemanagement.co.uk/article/1977134/uk-employers-use-ai-few-using-strategically-cipd-research-finds"
+            }
+          ]
         },
         {
           "title": "AI 进入职场之后，工会希望生产率提升能换来更短工时，而不只是更多任务",
@@ -529,7 +514,16 @@
           "published": "2026-12-05；影片于当日上映",
           "text": "这部由 Zack London 执导的科幻片以生成式 AI 制作为主要生产方式，但配音、音乐和剧组工作仍由真人完成，报道提到共有 31 人参与。它适合继续追踪影院排片、观众反馈和实际票房，而不是只看制作方对 AI 效率的宣传。",
           "maturity": "弱信号",
-          "links": []
+          "links": [
+            {
+              "label": "CBS News 原始报道",
+              "url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/"
+            },
+            {
+              "label": "ANI News 转述",
+              "url": "https://newsable.asianetnews.com/amp/entertainment/gods-don-t-give-gifts-becomes-the-first-fully-ai-created-feature-film-articleshow-zguznzw"
+            }
+          ]
         },
         {
           "title": "Art Basel Miami 的 Zero 10 单元把 AI 艺术带进了主流艺博会",
@@ -537,23 +531,46 @@
           "published": "2026-12-05；展览于 Art Basel Miami 期间举行",
           "text": "Zero 10 汇集生成式装置、早期计算机艺术和 AI 设计作品，展览同时呈现作者身份、技术控制与环境成本等争论。可继续观察：当 AI 艺术进入顶级艺博会，它是被纳入既有艺术市场，还是改变了市场评价作品的方式？",
           "maturity": "值得继续挖掘",
-          "links": []
+          "links": [
+            {
+              "label": "Art Basel Zero 10 项目页",
+              "url": "https://www.artbasel.com/zero-10?lang=en"
+            },
+            {
+              "label": "Art Basel Miami 2026 介绍",
+              "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1"
+            }
+          ]
         },
         {
-          "title": "YouTube 的新规则没有封杀 AI 音乐，而是先改变它能分到的钱",
-          "source": "TechCrunch｜Anthony Ha",
-          "published": "2026-12-05；YouTube 政策于 12 月 4 日公布",
-          "text": "YouTube 表示全 AI 生成音乐将不再参与 YouTube Premium 和 YouTube Music 的订阅收入分配，但没有宣布全面下架；AI 歌曲仍可能通过广告获得收入。平台也将推出歌手声音仿冒检测工具。关键细节仍未公布，包括如何判定“全 AI”。",
+          "title": "AI 用户开始花钱请真人艺术家，把 AI 生成的图像和设计重新做成实物",
+          "source": "TechRadar｜Becca Caddy",
+          "published": "2026-12-04；作者采访 Art & See 创始人及创作者",
+          "text": "一些用户先用 AI 生成肖像、婚礼场景、歌曲或家具设计，再付费请画家、音乐人、珠宝匠和家具师把它们做成真实作品。Art & See 会用系统分析图像风格，再匹配独立画家；客户也可以要求修改。这个反向案例值得追问：当生成变得廉价，为什么有人仍愿意为人的手艺付费？",
           "maturity": "值得继续挖掘",
-          "links": []
+          "links": [
+            {
+              "label": "TechRadar 原始报道",
+              "url": "https://www.techradar.com/ai-platforms-assistants/people-are-now-paying-real-artists-to-recreate-ai-generated-art-welcome-to-the-strange-new-world-of-human-washing"
+            }
+          ]
         },
         {
-          "title": "AI 时代的儿童玩具，开始被要求先证明自己适合和孩子聊天",
-          "source": "《The World of AI》每日新闻索引｜eBay、亚马逊 AI 玩具政策",
-          "published": "2026-12-05；相关平台措施于 12 月 2—5 日陆续公布",
-          "text": "儿童安全组织此前联名要求电商平台暂停销售内置生成式聊天机器人的儿童玩具；亚马逊和 eBay 随后分别调整上架政策。这个线索可以继续追踪独立测试中出现了哪些不适当回答，以及玩具公司如何证明产品安全。",
+          "title": "新闻机构开始为 AI 使用新闻内容寻找集体授权和收费方式",
+          "source": "INMA｜Earl J. Wilkinson",
+          "published": "2026-12-04；相关授权安排于 2026 年 11—12 月陆续公布",
+          "text": "INMA 报道称，Apple 将为 Siri 授权新闻内容，Yahoo 则成为 Internet Licensing Collective 的首个商业客户；该集体代表 3,000 多家出版商。它试图把过去平台带来流量的关系，转成 AI 产品使用新闻内容时的授权交易。可继续追问：小型媒体能否通过集体授权获得议价能力？",
           "maturity": "值得继续挖掘",
-          "links": []
+          "links": [
+            {
+              "label": "INMA 原始分析",
+              "url": "https://web.inma.org/blogs/the-distillation/post.cfm/apple-and-yahoo-just-opened-their-wallets"
+            },
+            {
+              "label": "Internet Licensing Collective 公告",
+              "url": "https://internetcollective.org/press/ilc-launch-2026"
+            }
+          ]
         }
       ],
       "xiaohongshu": [
