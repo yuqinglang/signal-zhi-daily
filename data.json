@@ -1,6 +1,247 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "days": [
+    {
+      "date": "2026-12-04",
+      "wechat": [
+        {
+          "title": "青少年正在把 AI 聊天机器人当作心理支持工具，但现有产品并不是为他们设计的",
+          "source": "npj Digital Medicine｜多学科研究团队观点论文",
+          "published": "2026-12-04；论文于 2026 年 3 月投稿、10 月接收",
+          "text": "论文指出，青少年已经使用通用生成式 AI 聊天机器人寻求心理支持，但行业、政策和研究尚未跟上。作者基于政策框架梳理与多方工作坊提出责任建议。适合继续追问：当青少年把聊天机器人当成倾诉对象，产品设计者、家长和学校分别承担什么责任？这是一篇观点与建议论文，不是临床疗效研究。",
+          "links": [
+            {
+              "label": "npj Digital Medicine 论文原文",
+              "url": "https://www.nature.com/articles/s41746-026-03461-0"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": [
+        {
+          "title": "电影演员为了演一名大提琴手，每天练琴四个多小时",
+          "source": "ABC News｜Pedro Pascal 与《Behemoth!》音乐采访",
+          "published": "2026-12-04；影片于 2026-12-03 在澳大利亚上映",
+          "text": "Pedro Pascal 原本并非《Behemoth!》的第一人选，另一位演员因档期退出后，他接下角色，并为饰演职业大提琴手每天练习四小时以上。这个细节可以连接演员训练、角色可信度与观众看不见的准备工作。",
+          "links": [
+            {
+              "label": "ABC 原始采访",
+              "url": "https://www.abc.net.au/news/2026-12-04/pedro-pascal-and-the-music-behind-behemoth/107440272"
+            }
+          ]
+        },
+        {
+          "title": "三位阿富汗女孩把秘密写作变成了一部电影",
+          "source": "Screen Anarchy｜《The Secret Reading Club of Kabul》导演专访",
+          "published": "2026-12-04；故事背景为塔利班统治下的阿富汗",
+          "text": "影片以三位年轻女性受到《安妮日记》启发、开始书写自身经历为入口。它不是简单的“女性勇敢发声”故事，更值得关注的是她们如何决定什么能写、什么能被看见，以及创作者怎样保护参与者。",
+          "links": [
+            {
+              "label": "Screen Anarchy 原始采访",
+              "url": "https://screenanarchy.com/international/interviews/"
+            }
+          ]
+        },
+        {
+          "title": "非洲文化工作者开着 WhatsApp 群聊，讨论怎么靠艺术养活自己",
+          "source": "Africa Is a Country｜Festival of Ideas 现场播客",
+          "published": "2026-12-10；现场讨论发生于 2025 年 6 月，肯尼亚内罗毕",
+          "text": "讨论者包括 Khanya Mtshali、Shamira Ibrahim、Boima Tucker、Maher Mezahi 等文化工作者。他们谈到艺术家如何靠全职工作、零工和不断减少的资助拼凑收入。值得从具体职业和收入组合入手，观察国际成功的非洲文化作品背后，创作者如何维持日常生活。",
+          "links": [
+            {
+              "label": "Africa Is a Country 原始播客与文字",
+              "url": "https://africasacountry.com/2026/12/the-art-of-making-ends-meet"
+            }
+          ]
+        },
+        {
+          "title": "纽约艺术家 Sarah Tortora 同时做艺术搬运、教学和制作工作，仍然担心看不起病",
+          "source": "The Art Newspaper｜Isa Farfan 人物报道",
+          "published": "2026-12-08；人物经历涉及疫情后纽约艺术劳动市场",
+          "text": "雕塑家 Sarah Tortora 通过多份自由职业维持创作，包括艺术品搬运、教学和制作；她告诉记者，医疗保险费用让她在使用电动工具时都担心受伤后的账单。纽约自由艺术工作者人数自疫情以来增长 12%，传统创意岗位则下降约 6%，数据来自 Center for an Urban Future。",
+          "links": [
+            {
+              "label": "The Art Newspaper 原始报道",
+              "url": "https://www.theartnewspaper.com/2026/12/07/gig-work-artists-affordability-us-new-york-chicago"
+            }
+          ]
+        },
+        {
+          "title": "年轻人重新学钩针和陶艺：手工艺正在变成一种社交内容",
+          "source": "TikTok Newsroom｜2026 Discovery Report",
+          "published": "2026-11-20；平台数据统计至 2026 年 8 月",
+          "text": "TikTok 报告称 16—24 岁用户中的 CraftTok 内容同比增长 46%，巴西与法国的钩针内容也明显增长。报告来自平台自身数据，下一步可以找真实创作者访谈：人们是为了拍视频开始做手工，还是先爱上手工，后来才开始记录？",
+          "links": [
+            {
+              "label": "TikTok 原始报告",
+              "url": "https://newsroom.tiktok.com/discovery-on-tiktok-what-young-people-explored-in-2026-ca?lang=en-CA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "wechat": [
+        {
+          "title": "AI 的基础设施并不只存在于云端：一组插画把数据标注员和数据中心重新画进画面",
+          "source": "爱丁堡大学 Planetary AI 项目",
+          "published": "2026-12-03；项目为期四年",
+          "text": "项目与在内罗毕、亚的斯亚贝巴工作的艺术家 Njung'e Wanjiru 及 Techworker Community Africa 合作。首批插画呈现数据标注员被管理者和算法监控、长时间审核有害内容的处境；另一组转向数据中心用水、土地迁移和能源问题。可作为公众号图文选题，具体人物与劳动细节比抽象谈“AI 代价”更有抓手。",
+          "links": [
+            {
+              "label": "爱丁堡大学项目介绍",
+              "url": "https://www.sps.ed.ac.uk/news-events/news/hidden-costs-ai-go-show-new-illustration-exhibition"
+            },
+            {
+              "label": "项目插画系列",
+              "url": "https://planetaryai.net"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": [
+        {
+          "title": "三位阿富汗年轻女性，偷偷写下自己在塔利班统治下的生活",
+          "source": "Screen Anarchy｜《The Secret Reading Club of Kabul》导演专访",
+          "published": "2026-12-04；影片拍摄涉及塔利班统治下的阿富汗",
+          "text": "导演 Shakiba Adil 与 Elina Hirvonen 谈到三位阿富汗年轻女性如何受到《安妮日记》启发，开始书写自己的生活，并决定哪些内容可以让外界看见。故事入口非常具体：写作、秘密阅读和“谁有权讲述自己的生活”。拍摄安全、人物身份保护及片中内容的真实性仍需继续核实。",
+          "links": [
+            {
+              "label": "Screen Anarchy 原始采访",
+              "url": "https://screenanarchy.com/international/interviews/"
+            }
+          ]
+        },
+        {
+          "title": "电影里的音乐不是配乐：它可能成为摄影机的第二份剧本",
+          "source": "The Credits｜《Behemoth!》摄影指导 Damián García 专访",
+          "published": "2026-12-08；影片于 2026 年上映",
+          "text": "摄影指导 Damián García 谈到 17 首作品、9 位作曲家如何影响摄影机语言、情绪节奏和视觉叙事。适合从一个幕后问题展开：当音乐先于画面或与画面并行生长，摄影师究竟怎样工作？",
+          "links": [
+            {
+              "label": "The Credits 原始采访",
+              "url": "https://www.motionpictures.org/category/interviews/"
+            }
+          ]
+        },
+        {
+          "title": "一部电影让九位作曲家各自写作，却要求他们拿到同样的报酬",
+          "source": "ABC Classic｜《Behemoth!》音乐制作采访",
+          "published": "2026-12-04；影片于 2026-12-03 在澳大利亚上映",
+          "text": "Tony Gilroy 的《Behemoth!》设置了四部虚构电影中的电影，由九位作曲家分别创作音乐，彼此不协商，以保留各自风格；ABC 报道称九人报酬相同。这个制作安排甚至影响了影片能否符合奥斯卡最佳原创配乐资格。可以追问：在一部电影里，署名、报酬和“作者性”如何分配？",
+          "links": [
+            {
+              "label": "ABC 原始报道与采访",
+              "url": "https://www.abc.net.au/news/2026-12-04/pedro-pascal-and-the-music-behind-behemoth/107440272"
+            }
+          ]
+        },
+        {
+          "title": "一个爵士钢琴家的音乐野心，和他必须面对的经济现实",
+          "source": "《日本时报》｜Junko Onishi 人物采访",
+          "published": "2026-12-04；采访发表于 2026 年 12 月",
+          "text": "爵士钢琴家 Junko Onishi 谈艺术野心、经济压力，以及维持创作所付出的个人代价。值得继续挖掘的是她如何在职业选择、演出收入和艺术标准之间做决定，而不是把人物简化成“坚持梦想”。",
+          "links": [
+            {
+              "label": "《日本时报》文化报道索引",
+              "url": "https://www.japantimes.co.jp/morearticles/culture/owlvideoplaypng/"
+            }
+          ]
+        },
+        {
+          "title": "一个网络文化研究者，为什么还在努力对未来保持乐观？",
+          "source": "The Creative Independent｜Ruby Justice Thelot 专访",
+          "published": "2026-12-03；人物长期从事设计、艺术与网络文化研究",
+          "text": "Ruby Justice Thelot 的身份横跨设计师、艺术家和 cyberethnographer（网络民族志研究者）。采访以她如何保持乐观为入口，适合观察一个长期研究网络文化的人，如何在日常工作中理解技术变化、社群和创作。需要继续阅读完整访谈，提取具体经历而非只引用态度。",
+          "links": [
+            {
+              "label": "The Creative Independent 原始采访",
+              "url": "https://thecreativeindependent.com/interviews/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "wechat": [
+        {
+          "title": "中国 AI 数据标注工作并非简单的“给图片打标签”",
+          "source": "Pengfei Fu，《Asian Communication Research》论文",
+          "published": "2026-11-30（纸本刊期）；研究于 2025—2026 年开展",
+          "text": "这篇基于中国数据标注企业民族志研究的论文，把数据标注描述为生成式 AI 文化生产背后的集体劳动与制度性协调。文中以烟台一位标注员在两块屏幕之间反复核对视频、培训文件和反馈表的场景开篇。适合继续追问：模型所谓的“创造力”，有多少来自被平台组织起来的人类判断？研究对象是特定企业，不能直接代表所有标注岗位。",
+          "links": [
+            {
+              "label": "论文原文",
+              "url": "https://acr.comm.or.kr/_PR/view/index.php?aidx=51707&bidx=4608"
+            }
+          ]
+        }
+      ],
+      "xiaohongshu": [
+        {
+          "title": "一个英国演员的导演处女作，为什么拒绝让拥有 3 亿粉丝的网红出演？",
+          "source": "Screen Anarchy｜Ray Panthaki 专访",
+          "published": "2026-12-03；影片《In Starland》于 2026 年 Tallinn 电影节展映",
+          "text": "演员 Ray Panthaki 谈到自己的首部长片《In Starland》，包括曾有人提议启用拥有庞大粉丝量的网红阵容，但这个方案最终没有成为影片方向。采访还提到他照顾年幼弟妹的经历，以及演员 Clarence Maclin 对影片的贡献。可以从“电影到底需要观众，还是需要流量入口”切入，但需进一步核对完整采访中选角决定的具体过程。",
+          "links": [
+            {
+              "label": "Screen Anarchy 原始采访",
+              "url": "https://screenanarchy.com/international/interviews/"
+            }
+          ]
+        },
+        {
+          "title": "一个澳大利亚导演，把复古电视节目拍成了自己的电影语言",
+          "source": "Screen Anarchy｜Dario Russo 导演访谈",
+          "published": "2026-12-02；《The Fox》为其首部长片",
+          "text": "Dario Russo 早年凭短片《Italian Spiderman》和剧集《Danger 5》形成鲜明的复古电视风格，首部长片《The Fox》继续挪用旧电视与电影类型的视觉语言。值得追问：怀旧究竟只是风格滤镜，还是一种重新讲当代故事的方法？",
+          "links": [
+            {
+              "label": "Screen Anarchy 原始采访",
+              "url": "https://screenanarchy.com/international/interviews/"
+            }
+          ]
+        },
+        {
+          "title": "《傲慢与偏见》服装设计师没有只做“古装”，她想复原真实的摄政时代衣服",
+          "source": "The Credits｜Charlotte Walter 专访",
+          "published": "2026-12-03；Netflix 新版《Pride and Prejudice》制作期",
+          "text": "服装设计师 Charlotte Walter 谈到新版《傲慢与偏见》的服装工作：重点不是把衣服做得像观众想象中的古典爱情，而是研究并复原摄政时期真实的穿着、色彩与工艺。可从一件衣服如何承载阶级、身体规训和时代审美切入。",
+          "links": [
+            {
+              "label": "The Credits 原始采访",
+              "url": "https://www.motionpictures.org/category/interviews/"
+            }
+          ]
+        },
+        {
+          "title": "一位导演如何把童年视角拍成电影的视觉语言",
+          "source": "The Credits｜Beth de Araújo 专访",
+          "published": "2026-12-02；影片《Josephine》此前获 Sundance 关注",
+          "text": "导演 Beth de Araújo 与摄影指导 Greta Zozula 讨论如何围绕儿童视角、记忆和情绪经验建立影像语言。值得继续看影片具体如何限制成人视角、调度镜头与声音，而不只是把“儿童视角”当成主题标签。",
+          "links": [
+            {
+              "label": "The Credits 原始采访",
+              "url": "https://www.motionpictures.org/category/interviews/"
+            }
+          ]
+        },
+        {
+          "title": "TikTok 上的年轻人，重新把钩针、陶艺和手工当成值得学习的兴趣",
+          "source": "TikTok Newsroom｜2026 Discovery Report",
+          "published": "2026-11-20；数据覆盖 2024 年 7 月至 2026 年 8 月",
+          "text": "TikTok 报告称，16—24 岁用户中的 CraftTok 内容同比增长 46%；巴西 Crochet 相关帖子增长 78%，法国增长 65%，德国陶艺绘画搜索增长 1,664%。这是平台自有数据，不能直接等同于整个年轻群体的兴趣变化，但可以找具体创作者，观察手工内容如何从观看变成学习和社群。",
+          "links": [
+            {
+              "label": "TikTok 原始报告",
+              "url": "https://newsroom.tiktok.com/discovery-on-tiktok-what-young-people-explored-in-2026-ca?lang=en-CA"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "wechat": [
