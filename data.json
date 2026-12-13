@@ -3,7 +3,72 @@
   "days": [
     {
       "date": "2026-12-13",
-      "wechat": [],
+      "wechat": [
+        {
+          "title": "AI 真的在抢走工作吗？OECD 调查发现，最先受影响的可能是职场新人",
+          "source": "OECD｜《The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers》",
+          "published": "2026-12-01；调查于 2026 年开展，覆盖 13 个 OECD 国家及日本",
+          "text": "OECD 汇总 8,000 多家雇主和 22,000 多名员工的调查。采用 AI 的雇主中，11% 在过去一年缩减员工人数；而在这些缩编企业中，只有少数将 AI 视为主要原因。但当 AI 确实参与裁员时，47% 的雇主表示职场新人受到的影响大于资深员工，只有 9% 认为资深员工受影响更大。整体就业尚未出现明显下滑，不代表每个职业阶段都承受相同压力。可追问：当初级岗位减少，年轻人还从哪里获得职业训练和经验？",
+          "maturity": "编译潜力高",
+          "links": [
+            {
+              "label": "OECD 原始报告",
+              "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+            }
+          ],
+          "type": "研究／就业与代际差异｜编译潜力高"
+        },
+        {
+          "title": "美国大学教师说：AI 没有替他们减负，反而让他们要做更多事",
+          "source": "美国大学教授协会（AAUP）｜《The State of AI in Higher Education》",
+          "published": "2026-12；调查问卷于 2026 年春季发出，收到 200 多份回复",
+          "text": "AAUP 对 1,999 名会员发出问卷，收到 200 多份回复，并对开放式回答进行人工编码。教师提到，学校削减助教、图书馆员和行政支持后，要求他们用 AI 补上缺口；学生使用 AI 又增加了教师核查和处理学术诚信问题的工作。一些教师还担忧 AI 被用于扫描教学大纲、监控课堂和重新利用课程内容。报告样本规模有限，不能代表美国所有高校，但记录了教师对工作量、学术自主权和技术采购决策权的具体感受。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "AAUP 原始报告",
+              "url": "https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education"
+            },
+            {
+              "label": "报告 PDF",
+              "url": "https://www.aaup.org/sites/default/files/2026-11/TRep-AI-in-Higher-Ed-December-2026.pdf"
+            }
+          ],
+          "type": "研究／教育劳动与机构治理｜值得继续挖掘"
+        },
+        {
+          "title": "AI 陪伴关系可能没有想象中持久：一款产品里，只有 0.6% 的角色在两周后仍被联系",
+          "source": "Bae Research｜《What people actually do with an AI companion》",
+          "published": "2026-12-12 更新；统计覆盖截至 2026-12-12 的 90 天",
+          "text": "AI 陪伴产品 Bae 公布平台匿名聚合数据：19,386 个活跃 AI 角色来自 14,816 名用户。70.3% 的角色被设定为女性；用户在使用当天平均会发送 6 条消息，但只有 0.6% 的角色在创建两周后仍收到消息。52.9% 的关系停留在最初阶段，只有 0.4% 进入更后面的阶段。数据来自一家产品自身，且无法说明用户为什么离开，不能代表整个 AI 陪伴市场。可追问：人们究竟是在寻找长期关系，还是短暂体验一种被回应的感觉？",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "Bae 原始数据与方法说明",
+              "url": "https://bae.ppl.studio/research"
+            },
+            {
+              "label": "Bae《State of AI Companions 2026》年度报告",
+              "url": "https://bae.ppl.studio/report/2026"
+            }
+          ],
+          "type": "平台数据／虚拟陪伴与关系｜值得继续挖掘"
+        },
+        {
+          "title": "硅谷科技人开始向拉比、牧师和佛教领袖寻求 AI 时代的精神答案",
+          "source": "San Francisco Chronicle｜《Silicon Valley is in spiritual crisis. These faith leaders are listening》",
+          "published": "2026-12-13；报道聚焦近期硅谷科技圈的交流",
+          "text": "报道记录了硅谷科技从业者和企业开始向宗教及精神领袖寻求建议。曾任科技高管、现任伯克利犹太会堂拉比的 Zvika Krieger，会就聊天机器人设计、用户福祉和企业价值观向公司提供咨询；Anthropic 曾与宗教学者举行闭门讨论，基督教和佛教领袖也与 AI 开发者交流工作流失、环境成本、孤独和社会极化等问题。报道还提到，湾区年轻人对祈祷和宗教社群的兴趣有所上升。可追问：当技术发展带来身份、意识和工作的不确定性，科技行业为什么重新寻找宗教语言？",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "San Francisco Chronicle 原始报道",
+              "url": "https://www.sfchronicle.com/bayarea/article/ai-tech-religion-god-22552891.php"
+            }
+          ],
+          "type": "人物故事／精神生活与 AI 文化｜值得继续挖掘"
+        }
+      ],
       "xiaohongshu": [
         {
           "title": "83 岁的导演迈克·李，可能拍完了人生最后一部电影",
