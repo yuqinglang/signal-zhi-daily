@@ -1,6 +1,82 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "days": [
+    {
+      "date": "2026-12-13",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "83 岁的导演迈克·李，可能拍完了人生最后一部电影",
+          "source": "Reuters｜导演 Mike Leigh 专访",
+          "published": "2026-12-10；新片于 2026-12-11 在美国部分影院上映",
+          "text": "罹患肌炎的 Mike Leigh 越来越难承担导演工作，但脑海中仍有许多创作构想。他长期采用一种特殊的拍摄方法：不以完整剧本开工，而是通过长时间排练和即兴表演，与演员共同发现人物和故事。值得追问：这种创作方法赋予演员怎样的权力？",
+          "maturity": "故事材料较完整",
+          "type": "电影／导演创作",
+          "links": [
+            {
+              "label": "Reuters 原始采访",
+              "url": "https://www.reuters.com/lifestyle/mike-leigh-heart-behind-tender-loving-care-why-this-may-be-his-last-film-2026-12-10/"
+            }
+          ]
+        },
+        {
+          "title": "一部讲述新加坡历史的动画电影，获得了安纳西最高奖",
+          "source": "Variety｜Jenny S. Li",
+          "published": "2026-12-08；影片于 2026 年 6 月获奖，12 月 12 日登陆中国影院",
+          "text": "《The Violinist》由新加坡导演 Ervin Han 与西班牙动画师 Raúl García 共同执导，背景是二战期间日本占领新加坡的历史。Han 谈到影片取得的成绩远超预期。值得追问：为什么选择动画来讲述这段历史？可以借国内上映契机，研究东南亚动画的创作与生产。",
+          "maturity": "值得继续挖掘",
+          "type": "动画／东南亚电影",
+          "links": [
+            {
+              "label": "Variety 报道",
+              "url": "https://email.devevil.com/news/annecy-winner-the-violinist-heads-to-china-as-director-ervin-han-readies-wula-1628002.html"
+            }
+          ]
+        },
+        {
+          "title": "一场健康危机之后，音乐人 Dawuna 不得不重新学习如何创作",
+          "source": "Crack Magazine｜Nathan Evans",
+          "published": "2026-11-26；人物经历始于 2021 年前后",
+          "text": "乌干达裔美国音乐人 Dawuna 曾担心脸上的文身影响求职。获得音乐合作机会后，他一度看到了摆脱传统雇佣生活的可能，随后却遭遇严重健康危机。值得追问：当熟悉的创作能力发生变化，一个人如何重新认识自己的才华？",
+          "maturity": "值得继续挖掘",
+          "type": "人物／音乐创作",
+          "links": [
+            {
+              "label": "Crack Magazine 人物专访",
+              "url": "https://crackmagazine.net/article/profiles/dawuna-interview-loves-arp/"
+            }
+          ]
+        },
+        {
+          "title": "博茨瓦纳音乐人把童年村庄的声音写进了重金属音乐",
+          "source": "博茨瓦纳 DailyNews｜人物采访",
+          "published": "2026-12-01；个人音乐事业始于 2025 年",
+          "text": "Dumisani Matiha 将重型摇滚、Kalanga 传统节奏与 Setswana 说唱结合。他童年听过的舞蹈团磁带、村庄祈雨仪式，都成为后来音乐创作的养分。值得追问：地方文化如何进入全球性的音乐类型？",
+          "maturity": "值得继续挖掘",
+          "type": "音乐／地方文化",
+          "links": [
+            {
+              "label": "DailyNews 原始采访",
+              "url": "https://dailynews.gov.bw/news-detail/94391"
+            }
+          ]
+        },
+        {
+          "title": "韩国成年人相约玩小时候的游戏，玩完就各自回家",
+          "source": "Arirang News｜记者 Chung Hye-lim",
+          "published": "2026-12-11；报道观察的聚会现象发生于 2026 年",
+          "text": "记者报道成年人相约玩警察抓小偷等童年游戏的聚会，也提到以咖啡代替酒精的晨间舞会。值得追问：年轻人是否开始喜欢不必维持长期关系的社交活动？这一入口贴近普通人的社交体验，但仍需寻找组织者及参与者采访。",
+          "maturity": "弱信号",
+          "type": "青年文化／社交方式",
+          "links": [
+            {
+              "label": "Arirang News 原始视频",
+              "url": "https://www.youtube.com/watch?v=z2tq5HsHVqc"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "wechat": [
