@@ -3,7 +3,68 @@
   "days": [
     {
       "date": "2026-12-14",
-      "wechat": [],
+      "wechat": [
+        {
+          "title": "苏州出现越来越多 AI 一人公司，年轻人正在把失业变成创业吗？",
+          "source": "《世界报》（Le Monde）｜Jordan Pouille",
+          "published": "2026-12-06；报道发表于 12 月 6 日，采访对象及企业实践发生于 2026 年",
+          "text": "报道写到苏州 23 岁的 Ella La，拥有 3D 动画和服装设计学历，却没能找到传统影视工作。她转而用 AI 制作竖屏短剧，并为当地商家直播。苏州设立了面向一人公司的共享办公空间，提供办公场地和 AI 算力支持；但部分创业者仍依靠伴侣或父母维持生活，也失去了传统雇员的社保保障。报道呈现的是具体个案及当地扶持实践，不宜直接推断所有 AI 一人公司都能稳定盈利。",
+          "maturity": "编译潜力高",
+          "links": [
+            {
+              "label": "Le Monde 原始报道",
+              "url": "https://www.lemonde.fr/en/economy/article/2026/12/06/the-rise-of-china-s-one-person-companies-the-ai-fueled-trend-masking-youth-unemployment_6796429_19.html"
+            }
+          ],
+          "type": "人物故事／劳动与职业身份｜编译潜力高"
+        },
+        {
+          "title": "印度一家茶馆坚持不让 AI 接管服务员的工作，却用 AI 管理整个生意",
+          "source": "Rest of World｜Damilare Dosunmu、Itika Sharma Punit 等",
+          "published": "2026-09-14；报道发表于 9 月 14 日，记录印度班加罗尔茶馆的经营实践",
+          "text": "班加罗尔茶馆 Patta Chai 的老板 Chinmayee Mishra 使用 ChatGPT 撰写社交媒体文案、分析销售数据、计算食谱成本，还用 AI 将英文员工指令翻译成印地语和孟加拉语。她也搭建 AI Agent，比较附近咖啡馆的菜单价格。但她拒绝二维码菜单、自动点单屏幕和 AI 顾客画像，认为熟客偏好的甜度由员工记住即可。这个案例来自单一经营者访谈，不能代表印度餐饮业整体。",
+          "maturity": "编译潜力高",
+          "links": [
+            {
+              "label": "Rest of World 原始报道",
+              "url": "https://restofworld.org/2026/global-workers-using-ai-at-work/"
+            }
+          ],
+          "type": "人物故事／日常商业与技术边界｜编译潜力高"
+        },
+        {
+          "title": "非洲年轻人一边积极使用 AI，一边担心它让自己更难找到工作",
+          "source": "African Youth Survey 2026｜Ichikowitz Family Foundation、PSB Insights；SocialNetLink 报道",
+          "published": "2026-12-09；调查覆盖 16 个非洲国家、4,901 名 18—24 岁年轻人",
+          "text": "调查显示，35% 的受访者每天使用 AI，国家之间差异明显：卢旺达为 57%，刚果共和国为 13%。82% 认为 AI 提高了工作效率，46% 认为 AI 让找工作变得更困难；卢旺达受访者中，认为 AI 让求职更困难的比例达到 75%。这是特定调查样本的结果，不代表非洲所有年轻人。可进一步核对问卷设计、各国样本构成，以及青年对“效率”和“就业机会”的具体理解。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "SocialNetLink 报道",
+              "url": "https://www.socialnetlink.org/2026/12/09/african-youth-survey-2026-ai-young-africans-divide/"
+            },
+            {
+              "label": "IOL 交叉报道",
+              "url": "https://iol.co.za/technology/2026-12-13-african-youth-survey-2026-reveals-stark-44-point-ai-adoption-divide-across-the-continent/"
+            }
+          ],
+          "type": "跨国调查／青年与阶层｜值得继续挖掘"
+        },
+        {
+          "title": "研究者追踪 2,000 多名 AI 用户半年：使用时间长短与幸福感并没有明显关联",
+          "source": "Anthropic Societal Impacts Team｜AI 使用与幸福感研究",
+          "published": "2026-12-02；首轮调查于 2026 年 3 月进行，追踪调查于 9 月进行",
+          "text": "研究团队在 3 月调查 2,192 名 Claude 用户，并在 9 月对其中 624 人进行追踪。研究发现，更有意识地使用 AI 的参与者，幸福感指标也更高；单纯使用时长和对话数量，与幸福感几乎没有明显关联。18—24 岁参与者对自身能力的信心在半年间下降了 0.27 分（满分 5 分）。研究属于观察性研究，不能证明 AI 使用导致信心下降；样本也来自主动参与研究的 Claude 用户。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "Anthropic 原始研究",
+              "url": "https://www.anthropic.com/research/wellbeing-ai-use"
+            }
+          ],
+          "type": "研究／心理与日常行为｜值得继续挖掘"
+        }
+      ],
       "xiaohongshu": [
         {
           "title": "日本无声电影时代，曾有一群比电影明星还受欢迎的讲述者",
