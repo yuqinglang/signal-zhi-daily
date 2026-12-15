@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "days": [
+    {
+      "date": "2026-12-15",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "墨西哥摔角手的面具，如何从街头走进艺术博物馆？",
+          "source": "《La Jornada》｜Mónica Mateos-Vega；《El País》摄影展报道",
+          "published": "《La Jornada》2023-02-21；《El País》2025-06-16。故事涉及墨西哥摔角文化数十年历史，摄影展《Khatarsis》于 2025 年报道。",
+          "text": "摄影展《Khatarsis》通过跨越 70 余年的影像回顾墨西哥摔角文化。材料提及传奇摔角手 El Santo 早期佩戴猪皮面具的照片、早期女性摔角手影像，以及摄影师 Lourdes Grobet 长期记录的摔角世界。可继续追问面具如何成为摔角手的身份符号，以及面具制作师与摔角手之间的合作。此前已研究过墨西哥女摔角手，但本条切口转向面具、摄影与视觉文化。",
+          "maturity": "值得继续挖掘",
+          "type": "摔角文化／摄影史／墨西哥",
+          "links": [
+            {
+              "label": "La Jornada 原始报道",
+              "url": "https://www.jornada.com.mx/2023/02/21/cultura/a03n1cul"
+            },
+            {
+              "label": "El País 摄影展报道",
+              "url": "https://elpais.com/mexico/2025-06-16/desde-el-santo-hasta-las-gladiadoras-del-ring-khatarsis-un-recorrido-visual-que-documenta-mas-de-70-anos-de-historia-de-la-lucha-libre.html"
+            }
+          ]
+        },
+        {
+          "title": "印度尼西亚一支朋克乐队的门票，是两公斤大米和一本书",
+          "source": "《The Jakarta Post》",
+          "published": "2026-10-31；报道发表于演出后。演出发生于 2026-10-10。",
+          "text": "报道介绍万隆朋克乐队 Dongker 在北雅加达举办的一场演出，观众入场需携带两公斤大米和一本书。乐队由万隆理工学院艺术与设计专业学生组建。值得继续核实物资最终去向、演出组织者的初衷，以及这场活动如何与当地社区发生联系。不要仅凭单场演出将其概括为印尼朋克场景的普遍做法。",
+          "maturity": "值得继续挖掘",
+          "type": "朋克／青年文化／印度尼西亚",
+          "links": [
+            {
+              "label": "The Jakarta Post 原始报道",
+              "url": "https://www.thejakartapost.com/indonesia/2026/10/31/rhizomaticmovements-help-youth-voice-political-messages"
+            }
+          ]
+        },
+        {
+          "title": "原来动画电影也有专门的服装设计师",
+          "source": "Cartoon Contender｜Nick Spake 采访 Neysa Bové",
+          "published": "2026-12-03；采访涉及《Ray Gunn》制作及 Neysa Bové 过往动画项目。",
+          "text": "动画服装设计师 Neysa Bové 曾参与《海洋奇缘》《魔法满屋》《寻龙传说》，并为 Brad Bird 的复古未来主义动画《Ray Gunn》设计服装。视频采访讨论动画服装设计与真人电影服装设计之间的共通之处。可追问：动画人物的衣服不需要真正缝制，为什么仍需要专门的服装设计师？设计师如何研究虚拟人物的布料、剪裁与文化背景？",
+          "maturity": "值得继续挖掘",
+          "type": "动画幕后／服装设计／美国",
+          "links": [
+            {
+              "label": "Cartoon Contender 原始视频采访",
+              "url": "https://cartooncontender.com/news-and-reviews/ray-gunn-costume-designer-neysa-bove-interview"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "wechat": [
