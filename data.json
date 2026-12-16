@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "days": [
+    {
+      "date": "2026-12-16",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "一位委内瑞拉计算机教师，和 13 岁儿子一起做起了网络零工",
+          "source": "Rest of World｜Julián Posada（耶鲁大学助理教授）",
+          "published": "2026-11-19；Rogelio 一家的经历主要发生于 2020 年 12 月至 2021 年",
+          "text": "Rogelio 原本是计算机教师，经济危机与疫情让一家人失去工作。13 岁的儿子先在 Hive、Remotasks 等平台标注汽车和道路图片，几个小时挣到 18 美分；父亲随后加入，第一天挣了 2 美元多。2020 年 12 月，全家一起做一项名为 Beast Mode 的任务，单日收入达到 20 美元，是他们后来再未达到的水平。到 2021 年初任务消失，收入跌破平台每周 5 美元的提现门槛。文章作者称自己六年来持续采访这类劳动者。公共性入口：专业教育和职业身份并不能保证稳定谋生，平台任务收入也可能突然消失。中国读者可以联想到学历、技能与实际收入之间的落差，但委内瑞拉的经济背景不能直接等同于中国就业环境。可追问：当孩子先找到赚钱方式、父母再加入时，家庭角色与劳动边界如何变化？",
+          "maturity": "故事材料较完整",
+          "type": "普通人谋生／平台零工／委内瑞拉",
+          "links": [
+            {
+              "label": "Rest of World 原始报道",
+              "url": "https://restofworld.org/2026/ai-jobs-skills-gig-work/"
+            }
+          ]
+        },
+        {
+          "title": "为了离喜欢的歌手更近一点，她兼职开 Uber 九个月，买下 1,400 美元的 VIP 门票",
+          "source": "The Guardian｜Rosalind Adams",
+          "published": "2026-09-21；Tara Bess 的演唱会经历发生于 2026 年 9 月前后",
+          "text": "43 岁的 Tara Bess 从佛罗里达出发去看 Harry Styles 在纽约 Madison Square Garden 的驻场演出。她在二手票务网站花 1,400 美元买 VIP 票，以便提前入场占据最前排；为了负担这趟行程，她兼职开 Uber、存了九个月的钱。她说近距离能看到歌手闭眼、听见舞台设备的细微声音，感觉与表演产生了更强连接。公共性入口：人们愿意为热爱投入多少时间和金钱，以及消费究竟买到什么体验。中国读者可能联想到为演唱会跨城、抢票、攒钱和购买 VIP 权益的经历，但不应把个案当作粉丝消费普遍水平。可追问：她付费购买的是座位、稀缺感，还是与偶像之间更近的情感距离？",
+          "maturity": "故事材料较完整",
+          "type": "演唱会／粉丝消费／美国",
+          "links": [
+            {
+              "label": "The Guardian 原始报道",
+              "url": "https://www.theguardian.com/culture/2026/sep/21/superfans-driving-concert-industry"
+            }
+          ]
+        },
+        {
+          "title": "Ramones 的统一皮夹克形象背后，四名成员几十年几乎不说话",
+          "source": "The Guardian｜Jim Farber；采访《End of the Century: The Story of the Ramones》两位导演 Michael Gramaglia、Jim Fields",
+          "published": "2026-12-09；纪录片《End of the Century》最初于 2003 年上映，4K 修复版于 2026-12-11 重映",
+          "text": "报道回顾 2003 年纪录片《End of the Century: The Story of the Ramones》及其 2026 年 4K 重映。乐队在舞台上以皮夹克、破牛仔裤和统一艺名塑造团结形象，成员私下却长期关系紧张：Joey 与 Johnny 因私人关系问题几十年只谈必要的事；Tommy 曾因乐队内部失调而离开。报道还提及成员各自的心理健康、成瘾与家庭经历。公共性入口：共同创造一件伟大作品的人，不一定能成为亲密朋友；职业合作与私人关系可能长期分离。中国读者可以联想到乐队、创业团队或长期合作伙伴关系。可追问：观众为什么会被“团结的乐队形象”吸引？了解成员真实关系后，反而更能理解他们的音乐吗？",
+          "maturity": "值得继续挖掘",
+          "type": "朋克／乐队关系／美国",
+          "links": [
+            {
+              "label": "The Guardian 原始报道",
+              "url": "https://www.theguardian.com/music/2026/dec/09/lost-ramones-documentary"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "wechat": [
