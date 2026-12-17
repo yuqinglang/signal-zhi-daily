@@ -3,7 +3,64 @@
   "days": [
     {
       "date": "2026-12-17",
-      "wechat": [],
+      "wechat": [
+        {
+          "title": "印度纺织工人戴着摄像头上班，每小时多挣 300 卢比",
+          "source": "Al Jazeera｜Umer Jan",
+          "published": "2026-12-16；报道发表于 12 月 16 日，现场照片摄于 12 月 8 日",
+          "text": "报道描述印度卡鲁尔的纺织工人佩戴头部摄像设备，记录日常生产动作；这些影像被加工为供美国客户使用的 AI 训练数据，参与者因此获得额外报酬。现有报道为评论文章，具体招募方、工人报酬结算方式、影像用途及劳动者知情同意范围仍需进一步核实。可追问：当工人熟练的身体动作成为训练数据，这些经验如何定价，劳动者是否拥有数据的后续使用权？",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "Al Jazeera 原始文章",
+              "url": "https://www.aljazeera.com/amp/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south"
+            }
+          ],
+          "type": "人物故事／数据劳动与身体技能｜值得继续挖掘"
+        },
+        {
+          "title": "普通人的家庭账单里，开始出现 AI 支出",
+          "source": "《人民日报》｜谢玮",
+          "published": "2026-12-16；报道发表于 12 月 16 日，采访对象的订阅行为发生于近期",
+          "text": "报道记录媒体工作者张莫曾同时订阅四款 AI 产品，每月花费近 300 元；视觉设计师孙悦购买近 600 元的年度会员，却仍需反复生成十多组海报方案，最后亲自修改。两个案例呈现 AI 订阅从尝鲜走向工作和生活开支的过程，但不能据此推断普通家庭的平均 AI 支出。可追问：AI 订阅正在成为怎样的一笔生活或职业开支，用户如何判断它是否值得续费？",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "《人民日报》原始报道",
+              "url": "https://kpzg.people.com.cn/n1/2026/1216/c404214-40852173.html"
+            }
+          ],
+          "type": "消费文化／AI 订阅与个人开支｜值得继续挖掘"
+        },
+        {
+          "title": "电工、修理工和农民都在怎样使用 AI？",
+          "source": "Google｜AI & Economy ATLAS 2.0；Zanna Iscenko、Anu Madgavkar",
+          "published": "2026-12-15；研究发表于 12 月 15 日，分析覆盖 151 个国家的 6000 万次交互",
+          "text": "Google 发布的研究分析其平台上的工作相关 AI 使用情况，称体力及手工职业贡献了近一成工作相关 AI 使用量；欧洲乡村地区涉及农业、建筑、维修和制造的 AI 使用比城市高约 30%。这些数据来自 Google 自有平台的交互记录，不等于各职业总体采用率，也存在用户和产品选择偏差。可追问：离开办公室之后，AI 如何进入依赖身体经验的职业？",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "Google 原始研究介绍",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+            }
+          ],
+          "type": "研究／地方生活与职业技能｜值得继续挖掘"
+        },
+        {
+          "title": "每个人的工作都变快了，但整个团队并没有",
+          "source": "Working Surface｜NTT DATA 产品经理 Kazuma Yoshimoto 案例",
+          "published": "2026-12-16；案例涉及其带领的 30 多人团队近期实践",
+          "text": "报道介绍 NTT DATA 产品经理 Kazuma Yoshimoto 带领的 30 多人团队。成员个人使用 AI 提速后，会议和审核仍然耗时；团队随后建立共享决策记录，一个月积累了 293 项决策，人工审核成为最慢环节。现有材料属于单一团队案例，尚需追溯当事人原始记录及具体流程。可追问：个人效率与集体效率之间，究竟隔着什么？",
+          "maturity": "弱信号",
+          "links": [
+            {
+              "label": "Working Surface 原始报道",
+              "url": "https://workingsurface.ai/issues/2026-12-16/"
+            }
+          ],
+          "type": "职场实践／组织协作与 AI 工作流｜弱信号"
+        }
+      ],
       "xiaohongshu": [
         {
           "title": "为什么越有个人风格的创作者，反而越需要独自承担工作？",
