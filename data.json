@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-19",
   "days": [
+    {
+      "date": "2026-12-19",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "一位日本朋克乐队成员，靠送外卖维持自己的音乐生活",
+          "source": "Rest of World｜Kaoruko Ishibushi",
+          "published": "2022-07-21；报道记录疫情期间及此前后 Kingo Tomioka 的工作经历。",
+          "text": "38 岁的 Kingo Tomioka 是后朋克乐队 Blue Straight 的成员。疫情期间，他失去了卡拉 OK 店的工作，随后尝试在便利店打工，最终成为外卖骑手。据报道，他每周工作最多 50 小时，努力工作时月收入可达 40 万日元。公共性入口：稳定工作与个人自由之间的取舍，以及用零工收入维持创作生活的可能性。中国读者可能联想到自由职业者如何用另一份工作供养真正热爱的事，但需注意报道中的收入是个案自述，不能视为普遍水平。可追问：送外卖对他而言是暂时过渡，还是一种主动选择的工作方式？需补查近况与实际净收入。",
+          "maturity": "故事材料较完整",
+          "type": "朋克／零工劳动与创作生计／日本",
+          "links": [
+            {
+              "label": "Rest of World 原始人物报道",
+              "url": "https://restofworld.org/2022/for-japanese-uber-delivery-drivers-gig-work-is-working/"
+            }
+          ]
+        },
+        {
+          "title": "71 岁开始学习芭蕾的人",
+          "source": "The Guardian｜Sanjoy Roy",
+          "published": "2026-03-03；报道讲述 Suzanne Tarlin 开始学习舞蹈后的经历。",
+          "text": "退休律师 Suzanne Tarlin 在朋友介绍下开始学习芭蕾和现代舞。她回忆第一次上课时非常紧张，此后十年间陆续参加不同机构的老年舞蹈课程。公共性入口：成年后重新学习一项不擅长的技能，以及面对笨拙、出丑和身体限制的心理门槛。中国读者可能联想到退休后的生活、成年兴趣班和非功利性的自我探索。可追问：当学习不再服务于职业成就，我们是否更容易允许自己从头开始？",
+          "maturity": "故事材料较完整",
+          "type": "舞蹈／身体与年龄／英国",
+          "links": [
+            {
+              "label": "The Guardian 原始人物报道",
+              "url": "https://www.theguardian.com/stage/2026/mar/03/stimulating-dance-retirees-angela-rippon-lets-dance-campaign"
+            }
+          ]
+        },
+        {
+          "title": "一位外卖骑手转行送快递，因为他想早点回家做晚饭",
+          "source": "Rest of World｜Daniela Dib",
+          "published": "2024-07-25；报道记录墨西哥电商包裹配送员的工作选择。",
+          "text": "46 岁的单亲父亲 Israel Valencia 从餐饮外卖转向电商包裹配送，希望下午四点前结束工作，为儿子准备晚饭。另一位骑手表示，送快递让他较少感受到来自商家和顾客的轻视。公共性入口：评价一份工作的好坏，除了收入，还包括时间支配权、家庭生活和日常受到的尊重。中国读者可能联想到平台劳动者在收入、工作强度与家庭时间之间的权衡。可追问：对一个需要照顾孩子的人来说，工作时间的可预测性是否比收入上限更重要？需补查行业近况及不同配送模式的劳动条件。",
+          "maturity": "故事材料较完整",
+          "type": "平台劳动／家庭照护与工作时间／墨西哥",
+          "links": [
+            {
+              "label": "Rest of World 原始报道",
+              "url": "https://restofworld.org/2024/aliexpress-delivery-pay-mexico/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "连续工作两个月，然后靠这笔钱度过三个月：南非自由音乐家的项目制生活",
+          "source": "Eyewitness News｜Palesa Manaleng",
+          "published": "2026-12-17；报道记录南非国家爱乐乐团巡演及大提琴手 Daliwonga Tshangela 的经历。",
+          "text": "大提琴手兼音乐教师 Daliwonga Tshangela 所在的国家爱乐乐团采用项目制，没有固定演奏员编制。音乐家独自练习数周，集中排练几天，巡演结束后工作便告一段落。他从小跟父母参加合唱团；此次巡演，他与一位 1994 年曾共同演出的同事再次同台，时隔三十多年。报道未提供可确认的具体收入金额。公共性入口：项目制工作者收入波动，以及短期合作关系中的情感连接。中国读者可能联想到自由职业、演出行业和项目制工作的不稳定，但南非乐团的制度背景不可直接等同。可追问：一份没有固定编制的职业，靠什么让人坚持几十年？",
+          "maturity": "故事材料较完整",
+          "type": "古典音乐／自由职业与谋生／南非",
+          "links": [
+            {
+              "label": "Eyewitness News 原始采访",
+              "url": "https://www.ewn.co.za/2026/12/17/love-for-the-music-hustle-between-the-gigs-daliwonga-tshangela-on-mzansi-philharmonics-tour"
+            }
+          ]
+        },
+        {
+          "title": "听众靠他的歌走出失恋，他却需要一次次回到失恋中",
+          "source": "Mail & Guardian｜Kibo Ngowi，Mandisi Dyantyis 专访",
+          "published": "2026-12-04；采访发表于该日。",
+          "text": "南非音乐人 Mandisi Dyantyis 谈到自己已经很难单纯为了享受而听音乐，总在分析音乐的构成。他也需要反复演唱那些源于个人痛苦经历的歌曲。听众可以借助歌曲消化悲伤，但创作者在表演时可能需要重新接近当年的情绪。公共性入口：私人经历被转化为作品之后，创作者是否还拥有遗忘它的自由？中国读者可能联想到写作、表演及其他创作劳动中的自我暴露与情绪劳动。可追问：当一段痛苦成为别人珍视的作品，创作者还能不能把它留在过去？",
+          "maturity": "故事材料较完整",
+          "type": "爵士音乐／创作与情绪劳动／南非",
+          "links": [
+            {
+              "label": "Mail & Guardian 原始专访",
+              "url": "https://mg.co.za/friday/2026-12-03-mandisi-dyantyis-owes-it-to-the-music/"
+            }
+          ]
+        },
+        {
+          "title": "一位导演希望观众躺下来观看她的电影",
+          "source": "Naima Morelli｜Saodat Ismailova 采访摘录",
+          "published": "2026-12-07；相关展览于 2026 年 9 月至 11 月在瑞士举行。",
+          "text": "乌兹别克斯坦导演 Saodat Ismailova 自 2018 年起使用中亚传统软垫 kurpacha 布置影像展。她观察到，身体充分放松时，观众往往愿意花更多时间观看作品。公共性入口：观看方式、身体姿势与注意力之间的关系。中国读者可能联想到倍速、刷屏与展览观看习惯。可追问：当观众躺下来观看，电影或影像作品与观众的关系会发生什么变化？目前所给来源为采访摘录页面，仍需找到并阅读完整采访。",
+          "maturity": "值得继续挖掘",
+          "type": "影像艺术／观看习惯与身体／乌兹别克斯坦",
+          "links": [
+            {
+              "label": "Naima Morelli 原始发布页面",
+              "url": "https://www.naimamorelli.com/2026/12/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "wechat": [
