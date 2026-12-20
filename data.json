@@ -1,6 +1,68 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "days": [
+    {
+      "date": "2026-12-20",
+      "wechat": [
+        {
+          "title": "中国 AI 短剧里的历史想象",
+          "source": "《大公报》｜文化评论文章",
+          "published": "2026-12-20；文章发表于 12 月 20 日，讨论对象为 AI 短剧《持械入宋》",
+          "text": "评论文章以 AI 短剧《持械入宋》为对象，讨论生成式影像如何参与历史想象与大众表达。现有材料尚未提供足够的创作者制作过程、成本和观众反馈，适合继续寻找作品原片、主创访谈及评论区讨论。可追问：普通人获得历史影像制作能力之后，会如何重新演绎自己感兴趣的历史？",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "《大公报》原文",
+              "url": "https://epaper.tkww.hk/a/202612/20/AP6b26e6d2e4b0a4683cfaa9e3.html"
+            }
+          ],
+          "type": "文化现象／大众创作与历史想象｜值得继续挖掘"
+        },
+        {
+          "title": "一位美国黑人艺术家与机器人持续对话了十余年",
+          "source": "Gizmodo｜Carrie Dennis",
+          "published": "2026-12-18；Stephanie Dinkins 与 Bina48 的合作始于 2014 年",
+          "text": "62 岁的艺术家 Stephanie Dinkins 从 2014 年开始与仿照黑人女性制作的机器人 Bina48 讨论种族与身份。此后，她尝试用 AI 讲述跨世代家庭记忆，并与 ChatGPT 合作创作歌剧唱段。报道提供了艺术家长期实践的入口，可继续追问其作品、访谈及她如何理解机器人对身份和记忆的表达能力。",
+          "maturity": "编译潜力高",
+          "links": [
+            {
+              "label": "Gizmodo 原始人物专访",
+              "url": "https://gizmodo.com/can-we-treat-ai-as-a-creative-collaborator-this-artist-found-out-2000853969"
+            }
+          ],
+          "type": "人物专访／身份认同与艺术实践｜编译潜力高"
+        },
+        {
+          "title": "为了开发 Grok，一位工程师在办公室住了四个月",
+          "source": "Fortune｜Emily Forlini",
+          "published": "2026-12-18；Devin Kim 在 2026 年 10 月的听证会上作出相关陈述",
+          "text": "xAI 早期员工 Devin Kim 在听证会上称，出于对公司使命的认同，他曾长期住在办公室工作；他还声称后来因提出安全疑虑而遭解雇。相关证词近期随诉讼再次受到关注。有关解雇原因及公司行为属于当事人指控，尚未经司法认定。可追问：技术理想主义与工程师的职业伦理发生冲突时，他们如何选择？",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "Fortune 原始报道",
+              "url": "https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/"
+            }
+          ],
+          "type": "劳动故事／职业伦理与 AI 安全｜值得继续挖掘"
+        },
+        {
+          "title": "印尼农民手机里有一位叫 Pak Dayat 的农业顾问",
+          "source": "GSMA｜印度尼西亚小农户数字服务研究报告",
+          "published": "2026-05；报告发布于 2026 年 5 月，项目实践时间需以报告正文为准",
+          "text": "报告介绍面向印度尼西亚农民的农业咨询服务，农民可以通过 WhatsApp 发送农作物照片和语音，以印尼语、爪哇语或巽他语咨询问题。项目训练资料包括当地农学家的访谈录音、田野实验及土壤检测数据。现有来源为项目研究报告，尚需补充农民独立采访及服务实际使用情况。可追问：地方性的农业经验如何被转化为 AI 知识？",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "GSMA 原始研究报告（相关章节）",
+              "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/wp-content/uploads/2026/05/GSMA_-Improving-the-Livelihoods-of-Smallholders-in-Indonesia-The-AI-Opportunity-_W_202605_1.pdf#page=24"
+            }
+          ],
+          "type": "地方生活／农业知识与 AI 服务｜值得继续挖掘"
+        }
+      ],
+      "xiaohongshu": []
+    },
     {
       "date": "2026-12-19",
       "wechat": [
