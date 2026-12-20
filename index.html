@@ -36,6 +36,11 @@
     .search-box:focus-within{border-color:#0a0a0a;outline:1px solid #0a0a0a}
     .search-input{font:inherit;font-size:14px;width:100%;min-width:0;border:0;outline:0;padding:12px 14px;background:transparent;color:var(--text)}
     .search-clear{border:0;background:transparent;padding:10px 14px;cursor:pointer;color:var(--muted);font-size:18px}
+    .highlight-filter{height:100%;border:0;border-left:1px solid var(--line);background:#fff;padding:0 13px;cursor:pointer;color:var(--text);font:inherit;font-size:12px;white-space:nowrap}
+    .highlight-filter:hover{background:#fff9c7}
+    .highlight-filter.is-active{background:#fff36a;font-weight:700}
+    .item-title.is-highlighted{width:fit-content;max-width:100%;padding:0 .18em;margin-left:-.18em;background:#fff36a;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+    .search-hit.is-highlighted{background:#fffbd2}
     .search-results{margin-top:12px;max-height:320px;overflow-y:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
     .search-hit{display:block;padding:12px 14px;border-bottom:1px solid var(--line);font-size:13px;line-height:1.5}
     .search-hit:last-child{border-bottom:0}
@@ -84,8 +89,9 @@
       <div class="search-box">
         <input class="search-input" id="topic-search" type="search" placeholder="输入关键词，例如：机器人、游戏、陪伴…" autocomplete="off" aria-controls="search-results" />
         <button class="search-clear" id="search-clear" type="button" aria-label="清空搜索" hidden>×</button>
+        <button class="highlight-filter" id="highlight-filter" type="button" aria-pressed="false">★ 只看高亮</button>
       </div>
-      <div class="search-note" id="search-note">搜索标题、摘要、来源与日期；点击结果跳转到对应新闻。</div>
+      <div class="search-note" id="search-note">搜索标题、摘要、来源与日期；右键选题标题可标记或取消高亮。</div>
       <div class="search-results" id="search-results" role="region" aria-label="搜索结果" hidden></div>
     </section>
     <div id="feed"></div>
@@ -94,8 +100,29 @@
   <script>
     const esc=(s='')=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#039;");
     const linkify=(text='')=>esc(text).replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>');
-    function renderItem(item,id){
-      const title=item.title?'<div class="item-title">'+esc(item.title)+'</div>':'';
+    const HIGHLIGHT_STORAGE_KEY='signal-zhi-daily-highlights-v1';
+    let highlightedKeys=new Set();
+    let showHighlightedOnly=false;
+    let allDays=[];
+    const makeHighlightKey=(date,kind,item)=>JSON.stringify([date,kind,item.title||'',item.source||'',item.published||'']);
+
+    function loadHighlights(){
+      try{
+        const saved=JSON.parse(localStorage.getItem(HIGHLIGHT_STORAGE_KEY)||'[]');
+        highlightedKeys=new Set(Array.isArray(saved)?saved:[]);
+      }catch(e){
+        highlightedKeys=new Set();
+      }
+    }
+    function saveHighlights(){
+      try{
+        localStorage.setItem(HIGHLIGHT_STORAGE_KEY,JSON.stringify([...highlightedKeys]));
+      }catch(e){
+        console.warn('无法保存高亮记录：',e);
+      }
+    }
+    function renderItem(item,id,key){
+      const title=item.title?'<div class="item-title" data-highlight-key="'+esc(key)+'">'+esc(item.title)+'</div>':'';
       const meta=[item.type,item.source,item.published].filter(Boolean);
       const metaHtml=meta.length?'<div class="item-meta">'+meta.map(esc).join(' · ')+'</div>':'';
       const links=(item.links||[]).map(l=>'<a class="source-link" href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'+esc(l.label||'原始链接')+' ↗</a>').join('');
@@ -103,35 +130,95 @@
       return '<article class="item" id="'+esc(id)+'">'+title+metaHtml+'<div class="item-body">'+linkify(item.text||'')+'</div>'+linksHtml+'</article>';
     }
     function renderSection(name,items,date,kind){
-      return '<section><div class="section-title">'+esc(name)+'</div>'+(items?.length?items.map((item,i)=>renderItem(item,'topic-'+date+'-'+kind+'-'+i)).join(''):'<div class="empty">暂无内容</div>')+'</section>';
+      return '<section><div class="section-title">'+esc(name)+'</div>'+(items?.length?items.map((item,i)=>renderItem(item,'topic-'+date+'-'+kind+'-'+i,makeHighlightKey(date,kind,item))).join(''):'<div class="empty">暂无内容</div>')+'</section>';
+    }
+    function renderFeed(days,onlyHighlighted=false){
+      const output=days.map(day=>{
+        const wechat=(day.wechat||[]).filter(item=>!onlyHighlighted||highlightedKeys.has(makeHighlightKey(day.date,'公众号',item)));
+        const xiaohongshu=(day.xiaohongshu||[]).filter(item=>!onlyHighlighted||highlightedKeys.has(makeHighlightKey(day.date,'小红书',item)));
+        if(onlyHighlighted&&!wechat.length&&!xiaohongshu.length)return '';
+        const sections=onlyHighlighted
+          ?(wechat.length?renderSection('微信公众号选题',wechat,day.date,'公众号'):'')+(xiaohongshu.length?renderSection('小红书选题',xiaohongshu,day.date,'小红书'):'')
+          :renderSection('微信公众号选题',wechat,day.date,'公众号')+renderSection('小红书选题',xiaohongshu,day.date,'小红书');
+        return '<section class="day"><div class="date">'+esc(day.date)+'</div><div class="grid">'+sections+'</div></section>';
+      }).join('');
+      return output||(onlyHighlighted?'<div class="empty">还没有高亮的选题。浏览选题时，在标题上点击右键即可收藏。</div>':'');
+    }
+    function applyHighlightStyles(root=document){
+      root.querySelectorAll('.item-title[data-highlight-key]').forEach(title=>{
+        title.classList.toggle('is-highlighted',highlightedKeys.has(title.dataset.highlightKey));
+      });
     }
     async function boot(){
       try{
+        loadHighlights();
         const r=await fetch('./data.json?ts='+Date.now(),{cache:'no-store'});
         const data=await r.json();
         document.getElementById('updated').textContent='更新于 '+(data.updated_at||'—');
-        const days=[...(data.days||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-        const index=days.flatMap(day=>[
-          ...(day.wechat||[]).map((item,i)=>({item,date:day.date,kind:'公众号',id:'topic-'+day.date+'-wechat-'+i})),
-          ...(day.xiaohongshu||[]).map((item,i)=>({item,date:day.date,kind:'小红书',id:'topic-'+day.date+'-xiaohongshu-'+i}))
+        allDays=[...(data.days||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+        const index=allDays.flatMap(day=>[
+          ...(day.wechat||[]).map((item,i)=>({item,date:day.date,kind:'公众号',id:'topic-'+day.date+'-wechat-'+i,key:makeHighlightKey(day.date,'公众号',item)})),
+          ...(day.xiaohongshu||[]).map((item,i)=>({item,date:day.date,kind:'小红书',id:'topic-'+day.date+'-xiaohongshu-'+i,key:makeHighlightKey(day.date,'小红书',item)}))
         ]);
         const input=document.getElementById('topic-search');
         const results=document.getElementById('search-results');
         const note=document.getElementById('search-note');
         const clear=document.getElementById('search-clear');
+        const filterButton=document.getElementById('highlight-filter');
+
+        const updateFilterButton=()=>{
+          filterButton.classList.toggle('is-active',showHighlightedOnly);
+          filterButton.setAttribute('aria-pressed',String(showHighlightedOnly));
+          filterButton.textContent=showHighlightedOnly?'★ 显示全部':'★ 只看高亮';
+        };
         const updateSearch=()=>{
           const q=input.value.trim().toLocaleLowerCase();
           clear.hidden=!q;
           results.hidden=!q;
-          if(!q){results.innerHTML='';note.textContent='搜索标题、摘要、来源与日期；点击结果跳转到对应新闻。';return;}
-          const matches=index.filter(({item,date})=>[item.title,item.text,item.source,item.published,item.type,date].filter(Boolean).join(' ').toLocaleLowerCase().includes(q));
-          note.textContent='找到 '+matches.length+' 条相关选题';
-          results.innerHTML=matches.length?matches.map(({item,date,kind,id})=>'<a class="search-hit" href="#'+esc(id)+'"><small>'+esc(date)+' · '+esc(kind)+' · '+esc(item.source||'')+'</small>'+esc(item.title||'未命名选题')+'</a>').join(''):'<div class="empty">没有找到相关选题，试试其他关键词。</div>';
+          if(!q){
+            results.innerHTML='';
+            note.textContent=showHighlightedOnly?'当前仅显示已高亮的选题；右键标题可取消高亮。':'搜索标题、摘要、来源与日期；右键选题标题可标记或取消高亮。';
+            return;
+          }
+          const matches=index.filter(({item,date,kind,key})=>
+            (!showHighlightedOnly||highlightedKeys.has(key))&&
+            [item.title,item.text,item.source,item.published,item.type,date,kind].filter(Boolean).join(' ').toLocaleLowerCase().includes(q)
+          );
+          note.textContent='找到 '+matches.length+' 条'+(showHighlightedOnly?'已高亮':'相关')+'选题';
+          results.innerHTML=matches.length?matches.map(({item,date,kind,id,key})=>'<a class="search-hit'+(highlightedKeys.has(key)?' is-highlighted':'')+'" href="#'+esc(id)+'"><small>'+esc(date)+' · '+esc(kind)+' · '+esc(item.source||'')+(highlightedKeys.has(key)?' · ★ 已高亮':'')+'</small>'+esc(item.title||'未命名选题')+'</a>').join(''):'<div class="empty">没有找到相关选题，试试其他关键词。</div>';
         };
+
         input.addEventListener('input',updateSearch);
         clear.addEventListener('click',()=>{input.value='';updateSearch();input.focus();});
+        filterButton.addEventListener('click',()=>{
+          showHighlightedOnly=!showHighlightedOnly;
+          updateFilterButton();
+          document.getElementById('feed').innerHTML=renderFeed(allDays,showHighlightedOnly);
+          applyHighlightStyles(document.getElementById('feed'));
+          updateSearch();
+        });
         results.addEventListener('click',e=>{if(e.target.closest('a')){results.hidden=true;note.textContent='已跳转至选题；继续输入可重新搜索。';}});
-        document.getElementById('feed').innerHTML=days.map(day=>'<section class="day"><div class="date">'+esc(day.date)+'</div><div class="grid">'+renderSection('微信公众号选题',day.wechat||[],day.date,'wechat')+renderSection('小红书选题',day.xiaohongshu||[],day.date,'xiaohongshu')+'</div></section>').join('');
+        const feed=document.getElementById('feed');
+        feed.addEventListener('contextmenu',e=>{
+          const title=e.target.closest('.item-title[data-highlight-key]');
+          if(!title)return;
+          e.preventDefault();
+          const key=title.dataset.highlightKey;
+          const isNowHighlighted=!highlightedKeys.has(key);
+          if(isNowHighlighted)highlightedKeys.add(key);
+          else highlightedKeys.delete(key);
+          saveHighlights();
+          if(showHighlightedOnly&&!isNowHighlighted){
+            feed.innerHTML=renderFeed(allDays,true);
+          }else{
+            title.classList.toggle('is-highlighted',isNowHighlighted);
+          }
+          updateSearch();
+        });
+
+        updateFilterButton();
+        feed.innerHTML=renderFeed(allDays,false);
+        applyHighlightStyles(feed);
       }catch(e){
         document.getElementById('updated').textContent='读取失败';
         document.getElementById('feed').innerHTML='<div class="empty">data.json 暂时无法读取。</div>';
