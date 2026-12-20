@@ -61,7 +61,50 @@
           "type": "地方生活／农业知识与 AI 服务｜值得继续挖掘"
         }
       ],
-      "xiaohongshu": []
+      "xiaohongshu": [
+        {
+          "title": "一位妻子整理了丈夫留下的一生",
+          "source": "《El País》｜西班牙文化报道",
+          "published": "2026-12-14；Carlos Saura 于 2023 年去世，家人此后整理其创作遗产。",
+          "text": "西班牙导演 Carlos Saura 去世后，妻子、演员 Eulàlia Ramon 整理并编目了他留下的大量创作资料。材料包括画满图案的电影剧本、私人通信、日程本、水彩画、经过手工加工的照片，以及他与导演布努埃尔掰手腕的照片。西班牙文化部以 95 万欧元购入其中相当一部分藏品；家人保留了另一部分资料、房屋及著作权，部分材料将用于电影工作坊。可继续追问：一个人的创作遗产如何由伴侣、家庭与公共机构共同保存？",
+          "maturity": "故事材料较完整",
+          "type": "电影史／私人记忆与创作遗产／西班牙",
+          "links": [
+            {
+              "label": "《El País》原始报道",
+              "url": "https://elpais.com/cultura/2026-12-14/el-ministerio-de-cultura-adquiere-gran-parte-del-legado-cinematografico-de-carlos-saura-desvelamos-en-exclusiva-su-contenido.html"
+            }
+          ]
+        },
+        {
+          "title": "年轻人重新走进萨尔萨舞厅",
+          "source": "《El País》哥伦比亚版｜Luis Carlos Pinzón",
+          "published": "2026-12-13；报道发表于 12 月 13 日，记录波哥大当下的萨尔萨舞厅场景。",
+          "text": "报道沿着波哥大的萨尔萨音乐场所展开。从 Chapinero 街区到 Primero de Mayo 大道，新一代参与者正在扩大这种传统音乐的受众，也丰富了当地舞厅的音乐选择。它呈现的是一种传统娱乐方式如何重新进入年轻人的夜生活。现有可访问来源为《El País》文化报道索引页，具体舞厅、参与者访谈与现场细节仍需进一步补齐。可继续追问：年轻人走进舞厅，是在寻找一种新的社交方式，还是重新发现父母辈熟悉的城市文化？",
+          "maturity": "值得继续挖掘",
+          "type": "舞蹈／青年文化与线下社交／哥伦比亚",
+          "links": [
+            {
+              "label": "《El País》文化报道索引",
+              "url": "https://elpais.com/noticias/cultura/3/"
+            }
+          ]
+        },
+        {
+          "title": "一场时隔半个世纪才与公众见面的老友聚会",
+          "source": "《卫报》｜Peter Bradshaw",
+          "published": "2026-12-09；聚会拍摄于 1972 年，纪录片影像长期未公开。",
+          "text": "1972 年，纪录片导演 William Greaves 在爵士音乐家 Duke Ellington 位于哈莱姆区的住宅里，组织了一场特别聚会。受邀者是当时仍然健在的哈莱姆文艺复兴时期文化名人，他们在客厅里谈论年轻时代的创作经历。这些影像长期未公开面世，如今成为纪录片《Once Upon a Time in Harlem》的核心素材。可继续追问：当一代艺术家在晚年重新讲述年轻时的自己，哪些记忆会被留下，哪些细节只有影像替他们保存？",
+          "maturity": "故事材料较完整",
+          "type": "纪录片／艺术家记忆与集体文化史／美国",
+          "links": [
+            {
+              "label": "《卫报》影片报道",
+              "url": "https://www.theguardian.com/film/2026/dec/09/once-upon-a-time-in-harlem-review-a-stellar-generation-of-black-artists-remember-their-renaissance"
+            }
+          ]
+        }
+      ]
     },
     {
       "date": "2026-12-19",
