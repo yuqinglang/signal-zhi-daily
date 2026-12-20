@@ -129,17 +129,17 @@
       const linksHtml=links?'<div class="item-links">'+links+'</div>':'';
       return '<article class="item" id="'+esc(id)+'">'+title+metaHtml+'<div class="item-body">'+linkify(item.text||'')+'</div>'+linksHtml+'</article>';
     }
-    function renderSection(name,items,date,kind){
-      return '<section><div class="section-title">'+esc(name)+'</div>'+(items?.length?items.map((item,i)=>renderItem(item,'topic-'+date+'-'+kind+'-'+i,makeHighlightKey(date,kind,item))).join(''):'<div class="empty">暂无内容</div>')+'</section>';
+    function renderSection(name,items,date,kind,highlightKind){
+      return '<section><div class="section-title">'+esc(name)+'</div>'+(items?.length?items.map(({item,i})=>renderItem(item,'topic-'+date+'-'+kind+'-'+i,makeHighlightKey(date,highlightKind,item))).join(''):'<div class="empty">暂无内容</div>')+'</section>';
     }
     function renderFeed(days,onlyHighlighted=false){
       const output=days.map(day=>{
-        const wechat=(day.wechat||[]).filter(item=>!onlyHighlighted||highlightedKeys.has(makeHighlightKey(day.date,'公众号',item)));
-        const xiaohongshu=(day.xiaohongshu||[]).filter(item=>!onlyHighlighted||highlightedKeys.has(makeHighlightKey(day.date,'小红书',item)));
+        const wechat=(day.wechat||[]).map((item,i)=>({item,i})).filter(({item})=>!onlyHighlighted||highlightedKeys.has(makeHighlightKey(day.date,'公众号',item)));
+        const xiaohongshu=(day.xiaohongshu||[]).map((item,i)=>({item,i})).filter(({item})=>!onlyHighlighted||highlightedKeys.has(makeHighlightKey(day.date,'小红书',item)));
         if(onlyHighlighted&&!wechat.length&&!xiaohongshu.length)return '';
         const sections=onlyHighlighted
-          ?(wechat.length?renderSection('微信公众号选题',wechat,day.date,'公众号'):'')+(xiaohongshu.length?renderSection('小红书选题',xiaohongshu,day.date,'小红书'):'')
-          :renderSection('微信公众号选题',wechat,day.date,'公众号')+renderSection('小红书选题',xiaohongshu,day.date,'小红书');
+          ?(wechat.length?renderSection('微信公众号选题',wechat,day.date,'wechat','公众号'):'')+(xiaohongshu.length?renderSection('小红书选题',xiaohongshu,day.date,'xiaohongshu','小红书'):'')
+          :renderSection('微信公众号选题',wechat,day.date,'wechat','公众号')+renderSection('小红书选题',xiaohongshu,day.date,'xiaohongshu','小红书');
         return '<section class="day"><div class="date">'+esc(day.date)+'</div><div class="grid">'+sections+'</div></section>';
       }).join('');
       return output||(onlyHighlighted?'<div class="empty">还没有高亮的选题。浏览选题时，在标题上点击右键即可收藏。</div>':'');
