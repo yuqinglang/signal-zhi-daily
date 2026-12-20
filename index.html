@@ -91,7 +91,7 @@
         <button class="search-clear" id="search-clear" type="button" aria-label="清空搜索" hidden>×</button>
         <button class="highlight-filter" id="highlight-filter" type="button" aria-pressed="false">★ 只看高亮</button>
       </div>
-      <div class="search-note" id="search-note">搜索标题、摘要、来源与日期；右键选题标题可标记或取消高亮。</div>
+      <div class="search-note" id="search-note">搜索标题、摘要、来源与日期；想高亮或撤销高亮，可以直接在 ChatGPT 对话中告诉我。</div>
       <div class="search-results" id="search-results" role="region" aria-label="搜索结果" hidden></div>
     </section>
     <div id="feed"></div>
@@ -100,27 +100,10 @@
   <script>
     const esc=(s='')=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#039;");
     const linkify=(text='')=>esc(text).replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>');
-    const HIGHLIGHT_STORAGE_KEY='signal-zhi-daily-highlights-v1';
     let highlightedKeys=new Set();
     let showHighlightedOnly=false;
     let allDays=[];
-    const makeHighlightKey=(date,kind,item)=>JSON.stringify([date,kind,item.title||'',item.source||'',item.published||'']);
-
-    function loadHighlights(){
-      try{
-        const saved=JSON.parse(localStorage.getItem(HIGHLIGHT_STORAGE_KEY)||'[]');
-        highlightedKeys=new Set(Array.isArray(saved)?saved:[]);
-      }catch(e){
-        highlightedKeys=new Set();
-      }
-    }
-    function saveHighlights(){
-      try{
-        localStorage.setItem(HIGHLIGHT_STORAGE_KEY,JSON.stringify([...highlightedKeys]));
-      }catch(e){
-        console.warn('无法保存高亮记录：',e);
-      }
-    }
+    const makeHighlightKey=(date,kind,item)=>JSON.stringify([date,kind,item.title||'']);
     function renderItem(item,id,key){
       const title=item.title?'<div class="item-title" data-highlight-key="'+esc(key)+'">'+esc(item.title)+'</div>':'';
       const meta=[item.type,item.source,item.published].filter(Boolean);
@@ -142,7 +125,7 @@
           :renderSection('微信公众号选题',wechat,day.date,'wechat','公众号')+renderSection('小红书选题',xiaohongshu,day.date,'xiaohongshu','小红书');
         return '<section class="day"><div class="date">'+esc(day.date)+'</div><div class="grid">'+sections+'</div></section>';
       }).join('');
-      return output||(onlyHighlighted?'<div class="empty">还没有高亮的选题。浏览选题时，在标题上点击右键即可收藏。</div>':'');
+      return output||(onlyHighlighted?'<div class="empty">还没有高亮的选题。你可以在 ChatGPT 对话中告诉我想收藏哪一条。</div>':'');
     }
     function applyHighlightStyles(root=document){
       root.querySelectorAll('.item-title[data-highlight-key]').forEach(title=>{
@@ -151,9 +134,13 @@
     }
     async function boot(){
       try{
-        loadHighlights();
-        const r=await fetch('./data.json?ts='+Date.now(),{cache:'no-store'});
+        const [r,highlightResponse]=await Promise.all([
+          fetch('./data.json?ts='+Date.now(),{cache:'no-store'}),
+          fetch('./highlights.json?ts='+Date.now(),{cache:'no-store'})
+        ]);
         const data=await r.json();
+        const highlightData=await highlightResponse.json();
+        highlightedKeys=new Set((highlightData.highlights||[]).map(entry=>typeof entry==='string'?entry:entry.key).filter(Boolean));
         document.getElementById('updated').textContent='更新于 '+(data.updated_at||'—');
         allDays=[...(data.days||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
         const index=allDays.flatMap(day=>[
@@ -177,7 +164,7 @@
           results.hidden=!q;
           if(!q){
             results.innerHTML='';
-            note.textContent=showHighlightedOnly?'当前仅显示已高亮的选题；右键标题可取消高亮。':'搜索标题、摘要、来源与日期；右键选题标题可标记或取消高亮。';
+            note.textContent=showHighlightedOnly?'当前仅显示云端已高亮的选题。':'搜索标题、摘要、来源与日期；想高亮或撤销高亮，可以直接在 ChatGPT 对话中告诉我。';
             return;
           }
           const matches=index.filter(({item,date,kind,key})=>
@@ -199,22 +186,6 @@
         });
         results.addEventListener('click',e=>{if(e.target.closest('a')){results.hidden=true;note.textContent='已跳转至选题；继续输入可重新搜索。';}});
         const feed=document.getElementById('feed');
-        feed.addEventListener('contextmenu',e=>{
-          const title=e.target.closest('.item-title[data-highlight-key]');
-          if(!title)return;
-          e.preventDefault();
-          const key=title.dataset.highlightKey;
-          const isNowHighlighted=!highlightedKeys.has(key);
-          if(isNowHighlighted)highlightedKeys.add(key);
-          else highlightedKeys.delete(key);
-          saveHighlights();
-          if(showHighlightedOnly&&!isNowHighlighted){
-            feed.innerHTML=renderFeed(allDays,true);
-          }else{
-            title.classList.toggle('is-highlighted',isNowHighlighted);
-          }
-          updateSearch();
-        });
 
         updateFilterButton();
         feed.innerHTML=renderFeed(allDays,false);
