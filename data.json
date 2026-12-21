@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "days": [
+    {
+      "date": "2026-12-21",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "印度苹果工厂开始争抢熟练工人",
+          "source": "Rest of World｜Chavi Mehta",
+          "published": "2026-12-14；报道讨论苹果扩大印度生产规模后，塔塔电子与富士康之间的熟练工人竞争。",
+          "text": "随着苹果扩大在印度的生产规模，塔塔电子与富士康开始争夺熟练工人。报道采访了五名现任及前任员工，谈及两家公司之间的人员流动；企业通过更高薪酬、更好的福利及更快的晋升机会吸引对方员工。报道呈现精密制造业一线劳动者积累的经验与技能，以及这些技能如何获得新的市场价值。",
+          "maturity": "值得继续挖掘",
+          "type": "劳动与职业／制造业／印度",
+          "links": [
+            {
+              "label": "Rest of World 原始报道",
+              "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/"
+            }
+          ]
+        },
+        {
+          "title": "达喀尔艺术双年展：不再要求人们表现得坚韧",
+          "source": "《El País》｜文化报道",
+          "published": "2026-12-02；第 16 届达喀尔艺术双年展于 2026-12-19 结束。",
+          "text": "第 16 届达喀尔艺术双年展以脆弱性与修复为主题。策展人 Morad Montazami 希望摆脱非洲必须不断证明自身韧性的叙事，转而关注脆弱、照料与互助。展览汇集 75 个艺术项目，涉及心理健康、生态与集体记忆等主题，另有超过 300 项独立文化活动在城市中展开。",
+          "maturity": "值得继续挖掘",
+          "type": "当代艺术／艺术展览／塞内加尔",
+          "links": [
+            {
+              "label": "《El País》西班牙语原始报道",
+              "url": "https://elpais.com/planeta-futuro/2026-12-02/la-bienal-de-dakar-explora-la-fragilidad-como-respuesta-a-un-mundo-en-crisis.html"
+            }
+          ]
+        },
+        {
+          "title": "Character.AI 用户可能失去对私人聊天记录的控制权",
+          "source": "Rest of World｜Danai Nesta Kupemba",
+          "published": "2026-12-04；报道发自哈拉雷，讨论 Character.AI 出售业务及用户数据的计划。",
+          "text": "报道关注 Character.AI 出售业务及用户数据的计划。这款陪伴型聊天机器人在发展中经济体的下载量超过 5000 万次，全球超过半数下载来自亚洲、非洲和拉丁美洲。随着业务易主，用户对于私人聊天记录的转移缺乏决定权，也不会从交易中获得收益。交易最终结果仍需追踪；下载量与用户实际活跃情况不可混为一谈。",
+          "maturity": "值得继续挖掘",
+          "type": "数字文化／AI 陪伴与隐私／全球（报道发自津巴布韦）",
+          "links": [
+            {
+              "label": "Rest of World 原始报道",
+              "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "wechat": [
