@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "days": [
+    {
+      "date": "2026-12-22",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "日本海女们正在经历海洋的衰老",
+          "source": "Vogue｜摄影师 Lee-Ann Olwage",
+          "published": "2026-12-16；报道聚焦日本三重县相差町海女的当下生活。",
+          "text": "三重县相差町的 Sachiko Okamoto 与母亲、妹妹共同经营旅馆，同时延续家族海女职业，不借助氧气瓶潜水捕捞海产。她会用蜂斗菜叶擦拭潜水镜以防起雾。由于渔获减少，当地海女开始经营面向游客的海女小屋，一边烤海鲜，一边讲述海上生活。报道提到，日本海女数量从 1978 年约 9000 人减少至如今约 2000 人。",
+          "maturity": "故事材料较完整",
+          "type": "传统职业／摄影纪实／日本",
+          "links": [
+            {
+              "label": "Vogue 原始摄影报道",
+              "url": "https://www.vogue.com/article/guardians-of-the-sea-an-intimate-portrait-of-the-ama-divers-of-osatsu"
+            }
+          ]
+        },
+        {
+          "title": "从理发店橱窗里的迈克尔·杰克逊开始的舞蹈人生",
+          "source": "The New Humanitarian｜Ndizeye Innocent（当事人第一人称自述）",
+          "published": "2026-12-02；讲述其童年观看 Michael Jackson MV，以及如今在马拉维 Dzaleka 难民营参与舞蹈的经历。",
+          "text": "Innocent 小时候站在理发店外，隔着玻璃观看 Michael Jackson 的 MV，想象自己也能那样跳舞。如今他生活在马拉维 Dzaleka 难民营，拥有商业管理学位，并以第一人称讲述舞蹈如何进入自己的人生，以及当地年轻人如何通过舞蹈维持梦想和自我表达。",
+          "maturity": "值得继续挖掘",
+          "type": "街舞／青年文化／布隆迪与马拉维",
+          "links": [
+            {
+              "label": "The New Humanitarian 当事人自述",
+              "url": "https://www.thenewhumanitarian.org/opinion/first-person/2026/12/02/express-yourself-how-dance-helps-refugees-malawi-keep-their-dreams-alive"
+            }
+          ]
+        },
+        {
+          "title": "一位母亲开始学习看气象图，为了让孩子继续读书",
+          "source": "《卫报》｜Care International 项目人物报道",
+          "published": "2026-12-21；报道记录马拉维农户应对降雨变化的经历。",
+          "text": "38 岁的 Loveness Chaponda 有四个孩子。此前遭遇干旱时，她不得不卖掉两只山羊维持家庭生活。今年，她通过当地援助项目学习解读季节性降雨预测，租下溪流附近的土地种植作物。报道还记录她坐在树荫下，向邻居 Dorothy 讲解用当地语言印制的降雨预测图。她希望收成能够支付两个正在读中学的孩子的学费。",
+          "maturity": "值得继续挖掘",
+          "type": "普通人生活／农业与教育／马拉维",
+          "links": [
+            {
+              "label": "《卫报》原始人物报道",
+              "url": "https://www.theguardian.com/society/2026/dec/21/care-international-project-farmers-malawi-el-nino-preparation"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "wechat": [
