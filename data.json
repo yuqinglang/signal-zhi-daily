@@ -3,7 +3,50 @@
   "days": [
     {
       "date": "2026-12-22",
-      "wechat": [],
+      "wechat": [
+        {
+          "title": "一位盲人用 AI 为其他盲人制作电影",
+          "source": "潮新闻｜记者郭闻",
+          "published": "2026-11-28；报道发表于 11 月 28 日，人物制作实践发生于 2026 年以来",
+          "text": "报道介绍昆明的彭耀宾，他在约 10 岁时完全失明，依靠读屏软件和键盘操作电脑，通过 AI 制作无障碍电影，让视障观众能够通过声音理解银幕上的故事。报道提到，2026 年以来他已制作十余部作品。现有材料为媒体报道，仍可补充作品样片、制作流程及视障观众的实际反馈。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "潮新闻原始报道",
+              "url": "https://tidenews.com.cn/news.html?id=3627166"
+            }
+          ],
+          "type": "电影文化／无障碍创作｜中国大陆"
+        },
+        {
+          "title": "一位艺术家用自己的脸和前任们的聊天记录，创造了一个 AI 男友",
+          "source": "Miami New Times｜Amanda Rosa",
+          "published": "2026-12-08；作品《Abel & I》于迈阿密艺术周展出",
+          "text": "31 岁的罗马尼亚艺术家 Aurora Mititelu 扫描自己的面部，并使用过去与恋人的聊天记录训练 AI，创造虚拟男性 Abel。在迈阿密艺术周展出的装置《Abel & I》中，她可以通过手机给 Abel 发消息，投影中的 Abel 会作出相应表情和动作。报道还记录了艺术家对亲密关系、个人记忆与虚拟伴侣的创作想法。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "Miami New Times 原始报道",
+              "url": "https://www.wlrn.org/light/arts-culture/2026-12-08/miami-art-week-doubled-down-on-ai-but-artists-have-mixed-feelings"
+            }
+          ],
+          "type": "当代艺术／亲密关系｜罗马尼亚、美国"
+        },
+        {
+          "title": "AI 让一位儿科医护人员终于可以看着患者说话",
+          "source": "NPR｜Andrea Hsu",
+          "published": "2026-12-20；音频采访发表于 12 月 20 日，受访者已使用相关工具三四个月",
+          "text": "儿科执业护士 Kiana Davis 在一所高中内的医疗中心工作。过去问诊时，她需要不断打字记录患者情况，因此难以始终面对患者。她开始使用 AI 提取病历信息、记录问诊内容，并表示现在能够看着患者的眼睛交流，问诊也更有人情味。这是医护人员的个人体验，不能据此推断整体医疗效果或所有临床工作者的体验。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "NPR 原始采访文字及音频",
+              "url": "https://www.wrkf.org/2026-12-20/ai-is-speeding-up-work-and-raising-expectations-for-workers"
+            }
+          ],
+          "type": "医疗文化／职业劳动｜美国"
+        }
+      ],
       "xiaohongshu": [
         {
           "title": "日本海女们正在经历海洋的衰老",
