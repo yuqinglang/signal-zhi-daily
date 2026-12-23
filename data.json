@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "days": [
+    {
+      "date": "2026-12-23",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "一座手风琴博物馆，为什么在入口处准备了纸巾？",
+          "source": "Connecticut Public 摄影记者 Ryan Caron King；NPR 年度摄影专题",
+          "published": "2026-12-21；照片拍摄于 2026-05-04。",
+          "text": "Paul Ramunni 五十多岁才开始收藏、修理手风琴，如今已收藏超过 500 架，并在一座老火车站里开设博物馆。他在入口处准备纸巾，因为有些客人看到这些乐器便会落泪。报道介绍，过去买不起钢琴的家庭可以借助手风琴演奏和声音乐；许多捐赠来的手风琴承载着原主人的人生记忆。报道将其描述为装着幸福的容器。",
+          "maturity": "值得继续挖掘",
+          "type": "音乐文化／私人记忆／美国",
+          "links": [
+            {
+              "label": "Connecticut Public / NPR 摄影报道",
+              "url": "https://www.kpbs.org/news/arts-culture/2026/12/21/2026-the-images-that-stayed-with-us"
+            }
+          ]
+        },
+        {
+          "title": "医生给孤独的人开了一张艺术处方",
+          "source": "PBS NewsHour｜Paul Solman",
+          "published": "2026-12-04；报道记录北卡罗来纳州夏洛特市的艺术处方计划。",
+          "text": "Alisha Bigby 经历家庭变故后，一度难以参与社交活动，常因恐慌取消邀约，独自待在黑暗房间或家门口。参与夏洛特市的艺术处方计划后，她开始参观博物馆。其中一幅名为《Drum Call》的画让她想起母亲生前收藏的小雕像。报道说，她后来已能够接受陌生记者采访。",
+          "maturity": "值得继续挖掘",
+          "type": "艺术疗愈／心理健康／美国",
+          "links": [
+            {
+              "label": "PBS NewsHour 原始视频及采访文字",
+              "url": "https://video.pioneer.org/video/december-4-2026-pbs-news-hour-full-episode-1796360401/"
+            }
+          ]
+        },
+        {
+          "title": "接受过 13 次面部手术的男孩，成为音乐剧《奇迹男孩》的主演",
+          "source": "Deseret News｜Lottie Johnson",
+          "published": "2026-12-19；年度报道回顾，故事涉及 12 岁演员 Max Voehl 及音乐剧《Wonder》。",
+          "text": "12 岁的 Max Voehl 出生时患有严重的双侧唇腭裂，十二年间接受了十三次手术。他成为《奇迹男孩》（Wonder）音乐剧改编版的主演，与故事主人公拥有相似的身体经历。报道还提到，演出结束后他会为观众签名。",
+          "maturity": "值得继续挖掘",
+          "type": "音乐剧／身体与成长／美国",
+          "links": [
+            {
+              "label": "Deseret News 人物报道回顾",
+              "url": "https://www.deseret.com/utah/2026/12/19/deseret-news-reporters-favorite-stories-2026/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "wechat": [
