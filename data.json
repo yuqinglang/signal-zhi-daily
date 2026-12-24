@@ -47,7 +47,50 @@
           "type": "社会实验／网络犯罪与 AI｜跨国"
         }
       ],
-      "xiaohongshu": []
+      "xiaohongshu": [
+        {
+          "title": "每年选择一位作家，让他陪伴自己一整年",
+          "source": "The Atlantic｜Adam Harris 等编辑",
+          "published": "2026-12-21；文章收录六位编辑的年末生活仪式。",
+          "text": "The Atlantic 编辑 Adam Harris 分享自己的年度阅读习惯：选择一位作家，在接下来的一年里持续阅读其作品，他曾选择詹姆斯·鲍德温（James Baldwin）。同篇文章中，Gisela Salim-Peyer 讲述委内瑞拉传统节日食物 Hallacas 的制作习俗，以及一些家庭如今用购买成品代替共同烹饪的变化。文章共收录六位编辑各自的年末生活仪式。",
+          "maturity": "值得继续挖掘",
+          "type": "阅读文化／生活仪式／美国、委内瑞拉",
+          "links": [
+            {
+              "label": "The Atlantic 原始文章",
+              "url": "https://www.theatlantic.com/newsletters/2026/12/six-unconventional-december-traditions-holiday-season/689879/"
+            }
+          ]
+        },
+        {
+          "title": "一位离开科技行业的女性，重新认领了童年时带有恶意的绰号",
+          "source": "South Seattle Emerald｜Bri Little",
+          "published": "2026-12-23；报道回顾 2026 年艺术文化故事，涉及艺术家 Karen Chang 的展览《Metamorphosis》。",
+          "text": "艺术家 Karen Chang 在个人展览《Metamorphosis》中，重新诠释童年时期别人给她起的绰号——母老虎（Tigress）。其中一幅作品描绘一位骑在老虎背上的女性。报道将这一创作与她离开科技行业、转向艺术创作的经历联系起来。现有材料来自年度回顾页面，具体展览与职业转型细节仍需进一步核对。",
+          "maturity": "值得继续挖掘",
+          "type": "视觉艺术／身份与职业转型／美国",
+          "links": [
+            {
+              "label": "South Seattle Emerald 年度回顾",
+              "url": "https://southseattleemerald.org/arts-culture/2026/12/23/the-year-in-review-arts-culture-stories-that-moved-us-in-2026"
+            }
+          ]
+        },
+        {
+          "title": "一个出生在荒野里的小女孩",
+          "source": "Northwest Public Broadcasting｜Anna King",
+          "published": "2026-12-21；照片拍摄于 2026-09-29。",
+          "text": "11 个月大的 Dahlia Jo Pozzi 随家人在俄勒冈州偏远地区的牧牛营地生活。全家在帐篷里住上两周，父亲骑马深入荒野，将母牛和小牛赶拢，为小牛断奶做准备。摄影师拍下 Dahlia 在旷野中一个没有水的儿童泳池里玩耍的画面。",
+          "maturity": "值得继续挖掘",
+          "type": "纪实摄影／乡村生活与家庭／美国",
+          "links": [
+            {
+              "label": "Northwest Public Broadcasting 原始摄影报道",
+              "url": "https://www.wprl.org/npr-news/2026-12-21/2026-the-images-that-stayed-with-us"
+            }
+          ]
+        }
+      ]
     },
     {
       "date": "2026-12-23",
