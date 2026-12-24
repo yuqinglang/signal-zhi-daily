@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "days": [
+    {
+      "date": "2026-12-24",
+      "wechat": [
+        {
+          "title": "爸妈，请不要在今年圣诞节送我 AI 礼物",
+          "source": "GQ｜文化评论",
+          "published": "2026-12-23；文章发表于 12 月 23 日，讨论 2026 年圣诞节礼物文化",
+          "text": "文章讨论 AI 生成的家庭肖像、定制纪念品和亲人传记作为节日礼物引发的反感。评论特别关注 AI 对家庭照片的修改：原本不够完美的面孔、表情和姿态，可能正是私人记忆的一部分。该文属于文化评论，并非家庭消费调查；具体家庭案例及作者引用的受访者仍需进一步核实。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "GQ 原始评论",
+              "url": "https://www.gq.com/story/say-no-to-ai-slopmas"
+            }
+          ],
+          "type": "家庭关系／代际文化｜美国"
+        },
+        {
+          "title": "亚马逊的软件工程师开始管理 AI，而不是管理人",
+          "source": "Business Insider｜原文作者署名以网页为准",
+          "published": "2026-12-23；报道发表于 12 月 23 日，涉及亚马逊内部近期 AI 工作流变化",
+          "text": "报道提到亚马逊内部约 39,000 名员工使用智能体工作空间 Kiro Crew。随着 AI 承担编程、测试和部署工作，工程师的职责更多转向制定规则和监督智能体。报道还讨论这种变化对工程师晋升、职级、薪酬及学习时间的影响。员工使用规模和具体职业影响应以公司口径及受访者材料进一步核实。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "Business Insider 原始报道",
+              "url": "https://www.businessinsider.com/amazon-ai-reset-career-ladder-software-engineers-2026-12"
+            }
+          ],
+          "type": "AI 巨头／职业文化与组织变化｜美国"
+        },
+        {
+          "title": "美联社创造了三个虚拟人物，让 AI 与诈骗犯聊天",
+          "source": "Associated Press、FRONTLINE｜调查报道",
+          "published": "2026-12-21；调查发表于 12 月 21 日，实验开展时间以报道为准",
+          "text": "记者团队创造 Dorothy、Karen 和 Travis 三个由 AI 驱动、受人工监督的虚拟人物，让他们接触网络诈骗者，但不汇款、不诱导犯罪。报道说，诈骗者使用程式化的亲密对话，并频繁更换账号和平台；部分诈骗者怀疑虚拟人物是同行。调查称发现 51 个加密货币钱包地址，并标记 144 个 Telegram 账号，部分被举报账号仍然活跃。需区分记者实验、账号关联判断与已证实犯罪事实。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "AP 原始调查",
+              "url": "https://apnews.com/article/02bea52307d189af8da8084d089d2378"
+            }
+          ],
+          "type": "社会实验／网络犯罪与 AI｜跨国"
+        }
+      ],
+      "xiaohongshu": []
+    },
     {
       "date": "2026-12-23",
       "wechat": [
