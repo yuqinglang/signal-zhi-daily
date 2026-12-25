@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "days": [
+    {
+      "date": "2026-12-25",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "成名之后，他依然改不掉贫穷时期养成的习惯",
+          "source": "CHANTO WEB｜富田夏子",
+          "published": "2026-12-15；采访日本搞笑艺人松阴寺太勇，谈及其长期贫困蛰伏期及如今的家庭生活。",
+          "text": "日本搞笑艺人松阴寺太勇经历过长达 15 年的贫困职业蛰伏期。如今事业有成，育有两个分别为 4 岁和 1 岁的女儿，也开始进行投资理财，但过去形成的金钱观依然影响着他。采访谈及孩子长大后家里的大米消耗增加，以及蔬菜和汽油价格上涨带来的生活感受。",
+          "maturity": "值得继续挖掘",
+          "type": "人物／喜剧文化与家庭经济／日本",
+          "links": [
+            {
+              "label": "CHANTO WEB 日语原始专访",
+              "url": "https://chanto.jp.net/articles/-/1009636?display=b"
+            }
+          ]
+        },
+        {
+          "title": "哥伦比亚女歌手把亲戚催婚写成了一首流行歌曲",
+          "source": "Infobae Colombia｜哥伦比亚音乐报道",
+          "published": "2026-12-23；歌曲《¿Cómo la ve?》于 2026 年 11 月 21 日在 Nicky Jam 演唱会上首次现场演唱。",
+          "text": "歌手 Pau Vergara 的新歌《¿Cómo la ve?》取材于节日家庭聚会。她在采访中提到，单身多年的人总会被姨妈们问起男朋友在哪里，并将其视为许多家庭聚会里的共同场景。歌曲将哥伦比亚传统节庆音乐、即兴民谣与当代都市音乐结合，讲述主动迈出恋爱第一步的故事。",
+          "maturity": "值得继续挖掘",
+          "type": "流行音乐／婚恋与家庭文化／哥伦比亚",
+          "links": [
+            {
+              "label": "Infobae Colombia 西班牙语原始报道",
+              "url": "https://www.infobae.com/colombia/2026/12/23/la-musica-colombiana-reune-tradicion-y-nuevos-sonidos-en-los-estrenos-decembrinos-de-2026-estos-fueron-los-canonazos-de-fin-de-ano/?outputType=amp-type"
+            }
+          ]
+        },
+        {
+          "title": "日本年轻人的新消费概念：时间奢侈品",
+          "source": "《纤研新闻》｜SHIBUYA109 Lab. 趋势研究",
+          "published": "2026-12-22；研究基于 2026 年 10—11 月对 408 名 15—24 岁女性的调查与分析。",
+          "text": "SHIBUYA109 Lab. 公布 2027 年趋势预测，将「タイムラグジュアリー」（Time Luxury）与「热烈、全力以赴」列为消费关键词。报道提到，年轻人对能够同时享受食物口感、声音等感官体验的消费项目表现出兴趣。当前摘要信息尚不足以还原完整研究方法与具体调查题项，相关结论应以完整报告为准。",
+          "maturity": "值得继续挖掘",
+          "type": "青年文化／消费观念／日本",
+          "links": [
+            {
+              "label": "《纤研新闻》日语原始报道",
+              "url": "https://senken.co.jp/posts/shibuya109lab-261222"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "wechat": [
