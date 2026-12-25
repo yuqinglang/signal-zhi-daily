@@ -3,7 +3,50 @@
   "days": [
     {
       "date": "2026-12-25",
-      "wechat": [],
+      "wechat": [
+        {
+          "title": "AI 让求职变得容易，却可能让年轻人更难找到工作",
+          "source": "NPR｜报道涉及经济学工作论文；原论文作者及标题待进一步核对",
+          "published": "2026-12-22；报道发表于 12 月 22 日，研究讨论当前 AI 辅助求职现象",
+          "text": "报道援引一项经济学工作论文称，约三分之二求职者使用 AI 辅助申请工作，包括撰写简历和求职信。当申请材料更容易被 AI 润色，部分企业可能转而依赖熟人推荐、更严格的面试及过往工作经历。这些变化可能使缺乏职业履历和人脉的年轻求职者处于不利地位。当前引用的是工作论文及媒体转述，具体样本、调查方法和因果关系需回到论文核实。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "NPR 原始报道",
+              "url": "https://www.whro.org/2026-12-22/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder"
+            }
+          ],
+          "type": "劳动文化／就业与招聘机制｜美国"
+        },
+        {
+          "title": "在 MIT，一群音乐家正在学习如何与 AI 即兴演奏",
+          "source": "MIT Media Lab｜Danna Lorch",
+          "published": "2026-11-17；项目实践时间以研究团队记录为准",
+          "text": "MIT Media Lab 报道音乐技术教授 Anna Huang 与 Joe Paradiso 发起的人机即兴演奏研究。音乐家、民族音乐学者和工程师定期聚集，与机器学习系统共同演奏；参与者会暂停演奏，讨论 AI 介入如何改变作品作者归属、音乐走向及乐手协作。研究团队计划将相关经验纳入未来音乐教学课程。该来源是研究机构的一手项目记录，尚可补充现场演奏影像及参与音乐家的独立访谈。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "MIT Media Lab 项目记录",
+              "url": "https://www-prod.media.mit.edu/articles/putting-a-spotlight-on-ai-society-and-humanity/"
+            }
+          ],
+          "type": "音乐文化／人机协作与创作｜美国"
+        },
+        {
+          "title": "印度创业者正在失去通过 WhatsApp 接触用户的机会",
+          "source": "Reuters｜印度竞争监管相关报道",
+          "published": "2026-12-22；报道发表于 12 月 22 日，相关限制据报道于 12 月 14 日实施，Meta 的 Muse 智能体于 12 月 16 日推出",
+          "text": "Reuters 报道称，投诉方指 Meta 限制包括 Instinct 在内的第三方 AI Agent 使用 WhatsApp，随后推出自有 Muse 智能体。WhatsApp 在印度拥有超过 5 亿用户，是当地创业公司接触消费者的重要渠道。印度竞争监管机构将调查 Meta 是否利用平台优势排斥竞争者。垄断指控尚未获得最终认定；需区分投诉方主张、Meta 的回应和监管程序进展。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "Reuters 原始报道",
+              "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/"
+            }
+          ],
+          "type": "AI 巨头／平台竞争与创业生态｜印度"
+        }
+      ],
       "xiaohongshu": [
         {
           "title": "成名之后，他依然改不掉贫穷时期养成的习惯",
