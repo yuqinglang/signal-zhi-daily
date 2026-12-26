@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "days": [
+    {
+      "date": "2026-12-26",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "当保姆提出想吃一份龙虾沙拉",
+          "source": "ABC News｜Bethany Braun-Silva；交叉参考《洛杉矶时报》Alexandra Del Rosario",
+          "published": "2026-12-10；争议源于 Nicky Hilton 在 2026-11-30 播出的播客中讲述的一段往事。",
+          "text": "希尔顿家族成员 Nicky Hilton 回忆，曾在餐厅用餐时询问前保姆想吃什么，对方点了龙虾沙拉，她对此感到意外。相关言论在社交媒体引发批评后，她于 12 月 10 日道歉，称自己的讲述不够体贴、后续回应也显得防御。报道聚焦雇主与家政劳动者之间的权力关系，以及雇主是否应为受雇照护者承担餐食费用等讨论。注意：这是她对多年前事件的个人回忆，报道没有提供前保姆本人的说法。",
+          "maturity": "值得继续挖掘",
+          "type": "名人文化／家政劳动与雇佣关系／美国",
+          "links": [
+            {
+              "label": "ABC News 原始报道",
+              "url": "https://abcnews.com/GMA/Culture/nicky-hilton-responds-backlash-nannys-lobster-salad-order/story?id=138787487"
+            },
+            {
+              "label": "《洛杉矶时报》交叉报道",
+              "url": "https://www.latimes.com/entertainment-arts/story/2026-12-10/nicky-hilton-apologizes-nanny-lobster-salad"
+            }
+          ]
+        },
+        {
+          "title": "美国大学里，把姐妹会生活变成职业的女孩",
+          "source": "《纽约时报》｜Vivian Yee",
+          "published": "2026-11-15；记者于 2026 年秋季返校季期间采访。",
+          "text": "20 岁的亚利桑那大学学生 Haley DeKreek 是一名 TikTok 创作者，拥有超过 45,000 名粉丝，并与品牌合作，最大一笔付费合作约 3,000 美元。她住在 Alpha Phi 姐妹会宿舍，宿舍收发室堆满品牌寄来的服装、美妆和护肤品，其中许多会出现在她的“Get Ready With Me”视频里。她表示，创作者收入已能负担自己的购物、饮食、旅行和美容服务。报道呈现了校园生活、社交媒体劳动与品牌营销之间的交叠；个案不代表普通大学生的普遍收入状况。",
+          "maturity": "故事材料较完整",
+          "type": "青年文化／网红经济与校园生活／美国",
+          "links": [
+            {
+              "label": "《纽约时报》原始报道",
+              "url": "https://www.nytimes.com/2026/11/15/us/haley-dekreek-sorority-influencer-college.html"
+            }
+          ]
+        },
+        {
+          "title": "圣诞消费：人们一边花钱，一边感到贫穷",
+          "source": "《卫报》｜Gaya Gupta、Michael Sainato",
+          "published": "2026-12-23；报道观察美国 2026 年圣诞购物季。",
+          "text": "《卫报》报道美国不同收入群体在节日消费中的处境差异：富裕消费者仍在购物，但也抱怨价格上涨；低收入家庭的消费则更多出于生活必需，部分家庭通过消耗储蓄或借贷维持开支。报道引用 Groundwork Collaborative 与 Century Foundation 于 2026 年 12 月发布的分析，称热门节日礼物价格较 2025 年上涨约 15%。这一数字指其分析的热门礼物价格，不应理解为所有商品或整体圣诞支出统一上涨 15%。",
+          "maturity": "故事材料较完整",
+          "type": "消费文化／生活成本与阶层差异／美国",
+          "links": [
+            {
+              "label": "《卫报》原始报道",
+              "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "wechat": [
