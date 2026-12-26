@@ -3,7 +3,50 @@
   "days": [
     {
       "date": "2026-12-26",
-      "wechat": [],
+      "wechat": [
+        {
+          "title": "硅谷的 AI 从业者回家过节，却不知道该怎么跟家人聊天",
+          "source": "The San Francisco Standard｜Heather Kelly",
+          "published": "2026-12-23；报道发表于 12 月 23 日，故事发生于 2026 年感恩节及节日期间",
+          "text": "报道采访 AI 行业从业者及其家人，呈现技术圈对 AI 风险的担忧如何进入家庭生活。23 岁的前 Anthropic 员工 Gavin Weinberg 感恩节回家后，召集父母、兄弟姐妹和女友观看一场约 30 分钟的 AI 风险演讲。另一位 AI 安全研究员 Christopher Ackerman 说，母亲开始阅读理性主义论坛 LessWrong，父亲则认为拔掉电源就能解决问题。Weinberg 表示自己担心未来陪伴家人的机会，也希望过一天不谈 AI 的日子。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "The San Francisco Standard 原始报道",
+              "url": "https://sfstandard.com/2026/12/23/ai-takeover-fears-holidays/"
+            }
+          ],
+          "type": "家庭关系／科技从业者文化｜美国"
+        },
+        {
+          "title": "一位艺术家花了近十年时间，创造自己的 AI 分身",
+          "source": "CULTURED｜Julia Halperin",
+          "published": "2026-12-18；Paul Chan 的项目开发历时近十年，相关作品于近期在纽约 Greene Naftali 画廊展出",
+          "text": "报道介绍艺术家 Paul Chan 长期开发的数字自我项目 Paul’（Paul Prime），尝试通过 AI 创造自己的数字版本。他在纽约 Greene Naftali 画廊展出相关作品，同时呈现技术含量较低的实体雕塑。报道还讨论艺术家 Trevor Paglen 将代码视为颜料、自己创造工具而非仅向现成 AI 输入提示词的创作观念。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "CULTURED 原始报道",
+              "url": "https://culturedmag.com/article/2026/12/18/art-ai-creative-industries-conflict/"
+            }
+          ],
+          "type": "当代艺术／数字身份与创作工具｜美国"
+        },
+        {
+          "title": "一边使用 AI，一边认为 AI 正在伤害社会的年轻人",
+          "source": "The Times of India｜转述 arXiv 探索性研究",
+          "published": "2026-12 月中旬；原始研究发表于 arXiv 的具体日期及论文信息待进一步核对",
+          "text": "报道转述一项调查 357 名美国 18—26 岁年轻人的研究，其中 231 人使用大语言模型。报道称，45% 的 AI 使用者认为这项技术正在伤害社会；受访者同时将 AI 用于完成作业、制定计划和情感支持，也担忧独立思考能力退化、信息失真及环境成本。该研究属于探索性研究，样本规模有限，不能证明因果关系，也不能代表全球年轻人。应回到论文核实样本招募、问题措辞及 45% 的计算口径。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "The Times of India 报道",
+              "url": "https://timesofindia.indiatimes.com/education/news/young-adults-use-ai-for-everything-from-assignments-to-emotional-support-yet-45-believe-it-is-harming-society-study-finds/articleshow/136613099.cms"
+            }
+          ],
+          "type": "青年文化／技术伦理与日常依赖｜美国"
+        }
+      ],
       "xiaohongshu": [
         {
           "title": "当保姆提出想吃一份龙虾沙拉",
