@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "days": [
+    {
+      "date": "2026-12-27",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "南亚传统披肩在欧美流行，制衣女工的工资却没有跟上",
+          "source": "Port of Entry｜Jennifer Chowdhury",
+          "published": "2026-04-25；报道讨论南亚传统披肩 Dupatta 进入欧美时尚消费市场的文化与劳动背景。",
+          "text": "作者从南亚传统披肩 Dupatta 在欧美时尚中的流行谈起，讨论传统服饰元素进入全球市场后，文化传播与原产地劳动者收入之间的落差。文章也提到，快时尚消费者中包括不少收入有限的移民后裔，他们同样需要负担得起的漂亮衣服。报道适合继续核对其关于制衣女工工资、供应链及具体品牌案例的证据，避免把文化挪用与劳动报酬之间的关系简单化。",
+          "maturity": "值得继续挖掘",
+          "type": "时尚文化／服装劳动／孟加拉国与南亚、欧美",
+          "links": [
+            {
+              "label": "Port of Entry 原始文章",
+              "url": "https://www.port-of-entry.com/p/your-dupatta-is-trending-her-wages"
+            }
+          ]
+        },
+        {
+          "title": "为了拍摄与世隔绝的人群，网红们正在做什么？",
+          "source": "《卫报》｜2026-09-05",
+          "published": "2026-09-05；报道回顾视频创作者 Mykhailo Polyakov 于 2025 年非法登上北桑提内尔岛并被捕的事件。",
+          "text": "报道讨论视频创作者为拍摄与世隔绝的桑提内尔人而前往北桑提内尔岛的行为。Mykhailo Polyakov 于 2025 年非法登岛后被捕。文章采访原住民权益倡导者，讨论创作者如何将观众对陌生文明的好奇转化为流量，以及被拍摄者是否拥有拒绝成为内容的权利；部分创作者则以文化记录、提高公众关注度为自己的行为辩护。需注意，涉及当地社群的具体情况，应以原住民权益组织及可靠的一手资料进一步核实。",
+          "maturity": "值得继续挖掘",
+          "type": "网络文化／创作者伦理／印度",
+          "links": [
+            {
+              "label": "《卫报》原始报道",
+              "url": "https://www.theguardian.com/world/2026/sep/05/colonialism-for-clicks-influencers-attempting-meet-film-worlds-most-isolated-tribes"
+            }
+          ]
+        },
+        {
+          "title": "Dua Lipa 与 Zadie Smith 谈文学批评的价值",
+          "source": "《卫报》｜2026-10-25；采访对象：Dua Lipa、Zadie Smith",
+          "published": "2026-10-25；对谈发生于伦敦文学节。",
+          "text": "Dua Lipa 在伦敦文学节采访作家 Zadie Smith。Smith 回忆自己 24 岁时经历失恋，在情人节当天完成成名作《白牙》，随后出门去夜店。两人还谈到文学批评：Smith 并不排斥负面评价，只要批评本身有见地；她认为文学批评对于培养审美判断力十分重要。此前摘要中提及的文化冲突与不平等讨论，建议回看完整采访再决定是否作为主切口。",
+          "maturity": "故事材料较完整",
+          "type": "文学／流行文化人物对谈／英国",
+          "links": [
+            {
+              "label": "《卫报》原始采访报道",
+              "url": "https://www.theguardian.com/books/2026/oct/25/zadie-smith-tells-dua-lipa-inequality-has-made-culture-clashes-feel-existential"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "wechat": [
