@@ -3,7 +3,50 @@
   "days": [
     {
       "date": "2026-12-27",
-      "wechat": [],
+      "wechat": [
+        {
+          "title": "荷兰法院叫停 Meta 智能眼镜的销售",
+          "source": "The Decoder｜Matthias Bastian；报道涉及荷兰法院裁决",
+          "published": "2026-12-25；法院裁决及销售限制的具体生效时间以裁决原文为准",
+          "text": "报道说，荷兰一家法院要求 Meta 停止销售其 AI 智能眼镜，并禁止将相关拍摄内容用于 AI 训练。法院关注眼镜外观不显眼可能使佩戴者在他人不知情时拍摄。报道还提到，若 Meta 不遵守裁决，可能面临最高 1,000 万欧元罚款。当前摘要尚未附法院裁决原文及 Meta 完整回应，具体禁令范围、适用产品和法律依据应以判决文件核实。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "The Decoder 报道",
+              "url": "https://the-decoder.com/artificial-intelligence-news/ai-and-society/"
+            }
+          ],
+          "type": "AI 巨头／隐私与可穿戴设备｜荷兰"
+        },
+        {
+          "title": "AI 时代的时尚行业，正在重新重视手工艺",
+          "source": "Vogue｜年度行业观察；作者署名以原文为准",
+          "published": "2026-12-22；报道发表于 12 月 22 日，讨论 2026 年时尚行业变化",
+          "text": "Vogue 的行业观察讨论生成式 AI 对时尚影像真实性、品牌工艺表达和创意岗位的影响。文章提到，一些品牌重新强调人工制作、传统工艺与品牌历史；同时，行业担忧初级创意岗位的基础工作被自动化后，年轻从业者如何积累经验、培养审美判断。报道还涉及线下体验、小众社群和个人意见的价值。需回到原文区分行业观察、具体品牌案例与作者判断。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "Vogue 原始报道",
+              "url": "https://www.vogue.com/article/how-2026-became-a-turning-point-for-fashion-tech"
+            }
+          ],
+          "type": "时尚文化／手工艺与创意劳动｜欧美"
+        },
+        {
+          "title": "西方六国的普通人，并不希望 AI 停止发展，而是希望它慢一点",
+          "source": "《卫报》｜转述 YouGov 六国调查",
+          "published": "2026-12-26；调查于 2026 年 12 月开展，具体田野日期及报告链接待核对",
+          "text": "《卫报》报道 YouGov 对英国、法国、德国、意大利、丹麦和美国开展的调查。报道称，各国对 AI 社会影响持悲观态度的人数约为乐观者的两倍；54%—61% 的受访者支持放慢 AI 发展速度但继续推进，62%—80% 对 AI 企业能否负责任地发展技术缺乏信心。具体国家样本量、题目措辞、加权方法和调查原始数据尚需核实，数字暂按媒体转述呈现。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "《卫报》原始报道",
+              "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            }
+          ],
+          "type": "社会心理／公众对 AI 的信任｜英国、法国、德国、意大利、丹麦、美国"
+        }
+      ],
       "xiaohongshu": [
         {
           "title": "南亚传统披肩在欧美流行，制衣女工的工资却没有跟上",
