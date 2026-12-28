@@ -51,7 +51,54 @@
           "type": "劳动文化／职业转型与技术工种｜日本"
         }
       ],
-      "xiaohongshu": []
+      "xiaohongshu": [
+        {
+          "title": "人是因为被遗忘，才渐渐忘记的",
+          "source": "电影《うぉっしゅ》发行方｜导演冈崎育之介",
+          "published": "2026-12-23；导演谈及电影创作起点。",
+          "text": "导演冈崎育之介谈到，祖母出现阿尔茨海默病相关认知障碍，逐渐认不出探望她的亲人。一次导演原定上午 11 点探望祖母，却睡到中午 12 点，这使他反省：在祖母忘记自己之前，自己是否早已在日常生活中一次次将祖母遗忘。这个经历成为电影创作起点。影片以明亮色彩和喜剧质感处理衰老与照护主题。此处为片方发布的创作材料，人物经历及诊断细节仍应以完整访谈为准。",
+          "maturity": "值得继续挖掘",
+          "type": "电影／家庭关系与记忆／日本",
+          "links": [
+            {
+              "label": "PR TIMES 日语原始材料",
+              "url": "https://prtimes.com/main/html/rd/p/000000008.000082715.html"
+            },
+            {
+              "label": "导演及主演访谈视频",
+              "url": "https://www.youtube.com/watch?v=jmS2h_A5hcI"
+            }
+          ]
+        },
+        {
+          "title": "曼谷的劳动者也有自己的时尚大片",
+          "source": "Dazed｜Ayla Angelos",
+          "published": "2026-12-21；摄影师 Chardchakaj Waikawee 的摄影项目《Youth》。",
+          "text": "泰国摄影师 Chardchakaj Waikawee 在《Youth》中拍摄摩托车司机、街头小贩、清洁工和建筑工人，呈现普通劳动者的个人审美与生命力。项目名称借用了泰语 wai run，摄影师以此表达一种不受实际年龄限制的年轻精神。报道提到，一位拍摄对象留着很高的粉色莫西干发型，开车时不得不打开天窗。该项目提供了观察劳动者如何通过穿着和造型表达自我的入口。",
+          "maturity": "故事材料较完整",
+          "type": "摄影／街头文化与劳动者审美／泰国",
+          "links": [
+            {
+              "label": "Dazed 原始报道及摄影作品",
+              "url": "https://editors.dazeddigital.com/art-photography/article/71559/1/photo-stories-global-2026-photography-mexico-myriam-booulos-ukraine"
+            }
+          ]
+        },
+        {
+          "title": "一群重新学习赚钱的女性，开了一场小集市",
+          "source": "IMN México｜2026-12-02",
+          "published": "2026-12-02；报道米却肯州 Mercadito Naranja 集市。",
+          "text": "墨西哥米却肯州举办 Mercadito Naranja 集市，摊位销售食物、甜品、服装和饰品，经营者是曾遭受家庭暴力、正在重建生活的女性。报道提到一位化名 María 的母亲，她曾长期遭受伴侣经济控制，后来决定寻求外界帮助。集市为参与者提供展示和销售产品的机会。现有材料尚不足以判断参与者的长期收入变化、经营持续性及项目规模。",
+          "maturity": "值得继续挖掘",
+          "type": "社区文化／女性谋生与经济自主／墨西哥",
+          "links": [
+            {
+              "label": "IMN México 西班牙语原始报道",
+              "url": "https://imnmexico.com/donde-la-memoria-se-vuelve-oficio-una-tarde-de-lucha-en-el-25n/"
+            }
+          ]
+        }
+      ]
     },
     {
       "date": "2026-12-27",
