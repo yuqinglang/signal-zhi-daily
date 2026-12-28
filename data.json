@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "days": [
+    {
+      "date": "2026-12-28",
+      "wechat": [
+        {
+          "title": "一位女演员授权了自己的脸和声音，然后看着另一个自己走红",
+          "source": "The Washington Post｜Violet Jira",
+          "published": "2026-12-26；Nuance Labs 于 2026-11-09 发布 AI 虚拟人 Emma",
+          "text": "29 岁的演员 Courtney Goffney 将自己的面部和声音授权给 Nuance Labs，成为实时对话式 AI 虚拟人 Emma 的原型。Emma 的视频获得数千万次观看。Goffney 要求 Emma 不被赋予种族身份，尽管虚拟人的外貌呈现为黑人女性；她认为自己的黑人身份来自个人生命经验，不应由 AI 代言。她对虚拟人的对话控制有限，也担心他人绕过限制或剪辑视频改变其表达。她未公开授权报酬。需注意，她是授权肖像和声音，而非简单地“出售自己”。",
+          "maturity": "编译潜力高",
+          "links": [
+            {
+              "label": "The Washington Post 人物专访",
+              "url": "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/"
+            },
+            {
+              "label": "The Next Web 后续核实报道",
+              "url": "https://thenextweb.com/news/emma-ai-avatar-actress-courtney-goffney-licence"
+            }
+          ],
+          "type": "演艺文化／数字人格与肖像权｜美国"
+        },
+        {
+          "title": "柬埔寨乡村女孩用 ChatGPT 改变了学校的规定",
+          "source": "UNICEF Cambodia｜Manami Kaneko",
+          "published": "2026-12-23；采访于 2026-10-22 在柬埔寨东北部 Kratie 省进行",
+          "text": "12 岁的 Vathana 曾每天只喝约 100 毫升水，常买能量饮料和油炸零食。她和同学在课间采访学生及学校小卖部经营者，周末访问当地医务人员，再用 Google 和 ChatGPT 整理调查资料、制作演示文稿。小卖部经营者起初不愿停止售卖，因为担心失去收入；女孩 Petty 意识到这一点，继续沟通。校长最终在升旗仪式上宣布，禁止校内销售不健康零食和能量饮料。报道还记录女孩们把健康饮食知识带回家庭。",
+          "maturity": "编译潜力高",
+          "links": [
+            {
+              "label": "UNICEF Cambodia 原始采访",
+              "url": "https://www.unicef.org/cambodia/stories/i-thought-all-food-was-healthy"
+            }
+          ],
+          "type": "教育文化／女性成长与社区行动｜柬埔寨"
+        },
+        {
+          "title": "因为 AI，日本一些年轻白领开始主动寻找技术工种",
+          "source": "株式会社ツナグバ｜企业招聘与转职支援案例；2026-12-25 发布",
+          "published": "2026-12-25；案例发生时间未在现有材料中明确",
+          "text": "ツナグバ发布的案例称，一名新卒 IT 从业者入职后约四个月没有获得项目分配，公司向其解释称，AI 发展导致面向无经验者的项目减少。该求职者随后转向半导体等制造业，现从事机器人相关工程工作。该案例来自转职服务机构的宣传材料，属于单一客户案例；AI 是否为项目减少的实际原因、转职后的岗位与收入情况，均缺少独立核实。",
+          "maturity": "值得继续挖掘",
+          "links": [
+            {
+              "label": "ツナグバ 官方新闻稿（PR TIMES）",
+              "url": "https://prtimes.com/main/html/rd/p/000000018.000144845.html"
+            }
+          ],
+          "type": "劳动文化／职业转型与技术工种｜日本"
+        }
+      ],
+      "xiaohongshu": []
+    },
     {
       "date": "2026-12-27",
       "wechat": [
