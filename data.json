@@ -3,7 +3,54 @@
   "days": [
     {
       "date": "2026-12-29",
-      "wechat": [],
+      "wechat": [
+        {
+          "title": "一部讲述 OpenAI 权力斗争的电影，险些无法上映",
+          "type": "电影文化／AI 巨头与企业权力｜美国",
+          "source": "《旧金山纪事报》｜Andrew Garfield、Luca Guadagnino 相关采访报道",
+          "published": "2026-12-29；报道回顾影片《Artificial》的发行经历及 2023 年 OpenAI 管理层风波",
+          "text": "电影《Artificial》由 Luca Guadagnino 执导，Andrew Garfield 饰演 Sam Altman，围绕 OpenAI 从非营利研究组织走向商业化，以及 2023 年 Sam Altman 被短暂罢免的风波展开。影片原由 Amazon MGM 参与制作并计划发行，后来 Amazon MGM 放弃发行，独立发行商 Neon 接手。报道将这一经历放在亚马逊与 OpenAI 的商业合作背景下讨论，但不能仅凭时间先后断定投资关系就是放弃发行的直接原因。Garfield 在采访中谈到，AI 可能带来巨大的福祉，也可能造成严重伤害；电影试图追问掌握技术权力的人如何面对这种责任。",
+          "maturity": "可继续深挖；企业投资与发行决策之间的因果关系需谨慎表述",
+          "links": [
+            {
+              "label": "《旧金山纪事报》｜Andrew Garfield 与导演采访",
+              "url": "https://www.sfchronicle.com/entertainment/movies-tv/article/artificial-san-francisco-openai-film-22567581.php"
+            },
+            {
+              "label": "Reuters｜影片发行经历与 Garfield 采访",
+              "url": "https://www.reuters.com/business/media-telecom/andrew-garfield-says-film-artificial-almost-didnt-have-studio-home-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "title": "AI 时代，日本职场出现了一个形容自己被取代的新词",
+          "type": "职场文化／网络语言与 AI 焦虑｜日本、美国",
+          "source": "Business Insider｜2026 年科技行业年度词汇盘点",
+          "published": "2026-12-29",
+          "text": "Business Insider 年度盘点整理了 2026 年科技行业出现的一批新词。其中，日语表达“gyurareru”被用来形容工作被 AI 夺走；“meat proxy”指把聊天机器人完成的工作冒充成自己劳动成果的人；“AI brain fry”描述持续监督 AI 工作带来的精神疲惫；“tokenmaxxing”则指通过大量消耗 token 来展示自己积极使用 AI。报道把这些词放在 AI 对就业、办公室劳动和身份焦虑的变化中讨论。需要注意，这是一篇年度词汇盘点，单个词语的起源、日语实际使用范围及流行程度，仍需进一步查证当地语料。",
+          "maturity": "待挖掘线索；尤其需要补充日语原始语料及词语传播证据",
+          "links": [
+            {
+              "label": "Business Insider｜2026 年科技行业新词",
+              "url": "https://www.businessinsider.com/words-define-tech-this-year-2026-12"
+            }
+          ]
+        },
+        {
+          "title": "数据中心可能是地球上最丑陋、也最诚实的建筑",
+          "type": "建筑文化／AI 基础设施与公共空间｜美国、欧洲",
+          "source": "《华盛顿邮报》｜建筑评论",
+          "published": "2026-12-26",
+          "text": "《华盛顿邮报》将 AI 数据中心称为“地球上最丑陋、也最诚实的建筑”：它们体量庞大、没有窗户、外观封闭而具有防御性。文章讨论数据中心扩张如何改变周边社区景观，并带来土地、能源和居民参与决策等问题。作者还提到棕地再利用、垂直或地下建设、回收服务器余热等替代思路。文中关于建筑审美的判断属于评论观点；有关社区成本和规划制度的论述，则可沿具体项目继续核实。",
+          "maturity": "评论与公共议题入口；可补充具体社区项目及能源数据",
+          "links": [
+            {
+              "label": "《华盛顿邮报》原文",
+              "url": "https://www.washingtonpost.com/style/2026/12/26/data-centers-are-ugliest-most-honest-buildings-planet/"
+            }
+          ]
+        }
+      ],
       "xiaohongshu": [
         {
           "title": "日本电影｜一位为养老攒钱的女人，决定不再攒钱了",
