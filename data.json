@@ -3,59 +3,59 @@
   "days": [
     {
       "date": "2026-12-30",
-      "wechat": [
+      "wechat": [],
+      "xiaohongshu": [
         {
-          "title": "澳大利亚新人作家一年拿下八个文学奖，却被指控使用 AI 写作",
-          "type": "文学／创作伦理与行业公平｜澳大利亚",
-          "source": "The Guardian｜Stephanie Convery",
-          "published": "2026-12-29（网页显示当地时间）；相关奖项及作品发表于 2026 年",
-          "text": "布里斯班艺术家兼作家 Kailum Graves 在 2026 年之前没有文学作品发表记录，今年却至少获得八个文学奖、另有六次入围，奖金和稿酬估计至少 1.8 万澳元。其中，获得 1.5 万澳元 Furphy 文学奖的短篇小说《The Magpies Have Unionised》被 Pangram 检测为 100% 由 AI 生成。多家刊物或奖项组织已撤下作品或展开调查。Graves 否认用 AI 写作，称自己使用 Grammarly 编辑，并表示自己写下了这些故事。必须区分：检测工具结果不是 AI 代写的确证；部分组织的决定也与作者是否配合调查有关。报道同时指出，澳大利亚作家协会 2025 年调查中，76% 受访作家上一财年写作收入低于 1.5 万澳元。这场争议触及文学奖有限的奖金、初出茅庐作者的机会，以及 AI 检测可靠性。",
-          "maturity": "报道材料较完整；AI 代写指控仍有争议，不能将检测结果当作定论",
+          "title": "阿根廷｜一场让书籍主动适应读者的无障碍书展",
+          "type": "文学／出版文化｜阿根廷",
+          "source": "《国家报》El País｜Mariana Otero",
+          "published": "2026年12月17日；书展于2026年12月3日在科尔多瓦举行",
+          "text": "阿根廷科尔多瓦举办首届无障碍书展「Lectura Sin Barreras」，共有68个参展方，展示盲文、图 pictogram、音频、二维码和适配文本等不同形式。18岁的 Salvador Carmona Minelli 患有语言障碍及认知方面的挑战，曾在学校遭遇老师的负面评价，如今带着自己撰写并绘制插图的自传《El niño que pudo》参展。另一对参展者 Rubén Orellano 与 Ana Daniele 都是盲人：Rubén 在失明后的低谷期开始给 Ana 发送朗诵情诗的录音，两人后来结婚并共同创作儿童读物。报道援引世界知识产权组织数据称，全球出版书籍中可获得无障碍版本的比例不到10%。",
+          "maturity": "故事材料较完整",
           "links": [
             {
-              "label": "The Guardian｜Stephanie Convery 原始报道",
-              "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
-            },
-            {
-              "label": "The Sydney Morning Herald｜当地后续报道",
-              "url": "https://www.smh.com.au/national/queensland/brisbane-author-s-work-pulled-by-publisher-amid-ai-allegations-20261229-p61p6y.html"
+              "label": "《国家报》｜Mariana Otero 原始报道",
+              "url": "https://elpais.com/america-futura/2026-12-17/leer-sin-barreras-la-feria-argentina-que-combate-la-brecha-de-libros-en-formato-accesible.html"
             }
           ]
         },
         {
-          "title": "AI 攻克数学难题后，数学家们却感到了失落",
-          "type": "科学文化／知识生产与职业身份｜美国、瑞士及国际数学界",
-          "source": "The Washington Post｜原文作者信息见报道",
-          "published": "2026-12-29；报道回顾 2026 年 5 月至 12 月 AI 数学研究进展",
-          "text": "《华盛顿邮报》回顾 AI 在 2026 年数学研究中的快速突破。文章提到，OpenAI 于 10 月 6 日发布了 700 多篇论文，涉及近 400 个数学问题；部分证明以 Lean 代码呈现，机器可以验证步骤正确，但数学家未必能理解其思路。日内瓦大学数学家、菲尔兹奖得主 Hugo Duminil-Copin 说，自己研究了二十年的一些问题像老朋友一样，而它们突然被解决，让他感到需要独处。另有研究者担忧，AI 公司以竞赛式方式发布成果、缺乏可读解释，会削弱同行协作。也有数学家认为，未来人的价值可能转向理解、解释机器找到的结果，以及人与人的学术交流。",
-          "maturity": "深度报道；涉及数学突破的具体证明仍需以论文和研究者后续验证为准",
+          "title": "日本｜摄影师潮田登久子拍了近半个世纪的冰箱",
+          "type": "摄影／家庭生活史｜日本",
+          "source": "《世界报》Le Monde｜Guillaume Delacroix",
+          "published": "2026年12月12日；摄影项目始于1981年",
+          "text": "日本摄影师潮田登久子（Tokuko Ushioda）自1981年起持续拍摄日本家庭的冰箱。她以黑白照片记录冰箱关门与打开的两个状态，逐渐积累约200组影像。最初的拍摄缘于女儿出生后，她与丈夫和孩子住进东京一间简朴住所，家中一台二手冰箱成为日常生活的中心。此后她拍摄父母、房东、朋友和熟人的冰箱；豆腐、味噌、腌菜、塑料瓶和加工食品等内容，留下了家庭饮食习惯与生活方式变化的痕迹。",
+          "maturity": "故事材料较完整",
           "links": [
             {
-              "label": "The Washington Post｜The year that AI broke mathematics",
-              "url": "https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics/"
+              "label": "《世界报》｜Guillaume Delacroix 原始报道",
+              "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/dans-le-refrigerateur-des-japonais-depuis-pres-d-un-demi-siecle-tokuko-ushioda-photographie-cet-objet-du-quotidien_6821152_4500055.html"
+            },
+            {
+              "label": "东京摄影美术馆｜1981年作品馆藏记录",
+              "url": "https://museumcollection.tokyo/works/6577921/"
             }
           ]
         },
         {
-          "title": "Meta 在印度封锁 WhatsApp 上的竞争对手 AI 助手，却推出了自己的 Muse",
-          "type": "AI 巨头／平台经济与市场竞争｜印度",
-          "source": "Reuters｜Aditya Kalra；另有 Munsif Vengattil 补充报道",
-          "published": "2026-12-22；投诉于 2026-12-19 提交，相关封锁发生于 12-14，Muse 于 12-16 在印度上线",
-          "text": "印度竞争委员会将审查一项针对 Meta 的投诉。非营利组织 Together We Fight Society 指称，Meta 在 12 月 14 日封锁 WhatsApp 上的第三方通用 AI 助手，两天后却在印度推出自家的 AI 助手 Muse。WhatsApp 在印度拥有超过 5 亿用户。投诉方认为，对没有营销预算的印度初创企业而言，已经安装在数亿部手机上的 WhatsApp 是低成本触达用户的重要渠道；封锁竞争者、同时推广自家产品，可能让 Meta 利用既有平台优势进入 AI 助手市场。Meta 未回应 Reuters 的置评请求；公司在其他市场的类似争议中则辩称，用户仍可通过操作系统、设备、网站等渠道使用其他 AI 服务。目前这是监管审查与投诉指控，不是已经作出的垄断认定。",
-          "maturity": "Reuters 独家报道；监管调查尚未形成最终裁决",
+          "title": "澳大利亚｜一只儿童回旋镖，让策展人惦记了很多年",
+          "type": "原住民艺术／博物馆收藏｜澳大利亚",
+          "source": "ABC Arts｜Jane Rocca；采访对象为策展人 Kimberley Moulton",
+          "published": "2025年5月26日；回旋镖于1920年代被发现，1938年进入博物馆藏品记录；相关双年展于2025年举办",
+          "text": "Yorta Yorta 原住民策展人 Kimberley Moulton 多年前在博物馆工作时，注意到一件被笼统标注为来自 Port Phillip 的儿童回旋镖。她一直想知道，曾经拥有它的孩子是谁，又是谁为孩子亲手制作了这件小物。2025年，她策划 TarraWarra 双年展「We Are Eagles」，为这件藏品及其制作者留出展示空间，并邀请 Wurundjeri 艺术家 Brooke Wandin 以此创作装置作品。故事也涉及博物馆如何记录、命名和展示原住民物件，以及策展人如何重新连接物件背后的记忆。",
+          "maturity": "故事材料较完整",
           "links": [
             {
-              "label": "Reuters｜Aditya Kalra 原始报道",
-              "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/"
+              "label": "ABC Arts｜Jane Rocca 原始报道",
+              "url": "https://www.abc.net.au/news/2025-05-26/human-zoo-indigenous-ethnographic-display-tarrawarra-biennial/105308380"
             },
             {
-              "label": "TechCrunch｜投诉文件及竞争者影响",
-              "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+              "label": "TarraWarra Museum of Art｜双年展官方资料",
+              "url": "https://www.twma.com.au/media-releases/tarrawarra-biennial-2025-we-are-eagles/"
             }
           ]
         }
-      ],
-      "xiaohongshu": []
+      ]
     },
     {
       "date": "2026-12-29",
