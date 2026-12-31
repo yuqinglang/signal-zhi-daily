@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-31",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "印度｜日薪五美元的搬运工，拒绝再打一份工",
+          "type": "劳动与生活方式｜印度",
+          "source": "NPR｜Kamala Thiagarajan；摄影 Viraj Nayar",
+          "published": "2026-09-20；报道于 2026-12-26 入选年度摄影故事",
+          "text": "60 岁的 Pavadairayan 在金奈渔港做搬运工，每天凌晨两点工作到七点，头顶约 16 公斤的鱼筐，往返四五十次，日薪约 5 美元。如果监管者怀疑鱼少了，他还可能被扣工资、罚款。但他拒绝像其他搬运工一样兼做零工，因为剩下的时间属于自己。吃饱肚子，躺在天空下，吹着咸咸的海风睡觉，在他看来就是天堂。",
+          "maturity": "人物细节具体；收入及工作条件以原报道为准",
+          "links": [
+            {
+              "label": "NPR｜原始人物报道及摄影作品",
+              "url": "https://www.kdlg.org/as-heard-on-npr/2026-09-20/these-stunning-photos-capture-the-hard-yet-fulfilling-lives-of-fisherfolk?_amp=true"
+            }
+          ]
+        },
+        {
+          "title": "西班牙｜普拉多博物馆用古典绘画回应《黑球》",
+          "type": "美术与电影｜西班牙",
+          "source": "Cadena SER",
+          "published": "2026-12-29",
+          "text": "普拉多博物馆在年末发布特别视频，以电影《黑球》的配乐串联馆藏绘画，包括索罗亚的《海滩上的男孩们》、戈雅的《巨人》以及不同版本的圣塞巴斯蒂安画像。博物馆通过古典艺术与当代电影的并置，呈现跨越时代的脆弱、痛苦、身份认同与自由。",
+          "maturity": "文化机构的跨媒介回应；建议以视频原件核对具体作品及配乐",
+          "links": [
+            {
+              "label": "Cadena SER｜西班牙语原始报道",
+              "url": "https://cadenaser.com/nacional/2026/12/29/de-goya-a-sorolla-el-prado-descubre-las-pinturas-que-dialogan-con-la-bola-negra-cadena-ser/"
+            }
+          ]
+        },
+        {
+          "title": "日本｜跨年街采里，有人把三分之二的年份留给休息",
+          "type": "工作与生活观念｜日本",
+          "source": "仙台放送／FNN",
+          "published": "2026-12-31",
+          "text": "仙台放送在年末走上街头，询问普通市民这一年过得怎么样。一名男性说，自己三月辞掉工作，一个月前才重新开始工作，这一年大约有三分之二的时间在休息。另一位母亲谈起孩子能够与朋友相聚的快乐；街采也记录了年轻人对来年求职的期待。这是一组普通人的年末生活切片，不宜将个别受访者的经历扩大为日本年轻人的整体趋势。",
+          "maturity": "街头采访个案；人物材料较薄，不能代表整体就业状况",
+          "links": [
+            {
+              "label": "仙台放送／FNN｜日语街采原文",
+              "url": "https://www.fnn.jp/articles/-/1181140"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "wechat": [
