@@ -3,7 +3,54 @@
   "days": [
     {
       "date": "2026-12-31",
-      "wechat": [],
+      "wechat": [
+        {
+          "title": "英国聋人群体为 AI 时代创造了 100 个新手语",
+          "type": "语言文化／无障碍与知识平权｜英国",
+          "source": "英国皇家学会（The Royal Society）；合作方包括爱丁堡大学苏格兰感官中心",
+          "published": "2026-12-16",
+          "text": "英国皇家学会与爱丁堡大学苏格兰感官中心合作，召集聋人科学家、教师及手语语言学家，为 100 个 AI 相关术语创造新的英国手语表达。词汇不仅包括技术概念，也包括 AI Slop（AI 生成的低质量内容）、Deepfake（深度伪造）、Hallucination（幻觉）等社会讨论中的词语。选题重点是：当 AI 成为公共生活的一部分，聋人社群如何参与定义新技术，而不是等着别人替他们翻译。原始材料及具体词表应进一步核对。",
+          "maturity": "机构项目线索；需打开原始材料核实项目名称、参与者及 100 个词汇的完整清单",
+          "links": [
+            {
+              "label": "英国皇家学会｜原始材料",
+              "url": "https://royalsociety.org/news/2026/12/ai-british-sign-language/"
+            }
+          ]
+        },
+        {
+          "title": "Meta AI 负责人因发表贬低人类的言论而公开道歉",
+          "type": "科技精英文化／AI 巨头｜美国",
+          "source": "The Guardian；Business Insider；据称相关录音由《纽约时报》取得",
+          "published": "2026-12-30；相关言论据报道发表于 2026 年夏季的一场私人创业者聚会",
+          "text": "报道聚焦 Meta 首席 AI 官 Alexandr Wang 在私人聚会讨论 AI 超越人类时发表的争议言论，其中包含针对残障人士的侮辱性词汇。他随后公开道歉，称措辞不当，并表示部分言论被脱离语境传播。报道还提及他对 AI 可能改变财富分配、普通劳动者经济价值的担忧。需要区分：目前呈现的是媒体对录音及当事人回应的转述；完整录音、上下文及相关引语仍应进一步核验。",
+          "maturity": "媒体转述与当事人回应；完整录音及语境尚需核实",
+          "links": [
+            {
+              "label": "The Guardian｜原始报道",
+              "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+            },
+            {
+              "label": "Business Insider｜后续讨论",
+              "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI 基金会一年内承诺捐赠超过 10 亿美元",
+          "type": "公益文化／科技财富分配｜美国",
+          "source": "Financial Times（《金融时报》）",
+          "published": "2026-12-30",
+          "text": "《金融时报》报道，OpenAI 基金会在首年承诺向超过 200 家机构提供资金，涉及个性化癌症疫苗研究、青少年福祉、职业培训及地方新闻业等领域。报道同时提到，基金会的资助能力与其持有的 OpenAI 商业实体股权价值有关。需要注意，承诺资助不等于资金已经全部拨付；涉及金额、项目名单及基金会资产结构，应以原文和基金会披露为准。",
+          "maturity": "媒体报道；需区分承诺金额与实际拨款，并核对基金会原始披露",
+          "links": [
+            {
+              "label": "Financial Times｜原始报道",
+              "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080"
+            }
+          ]
+        }
+      ],
       "xiaohongshu": [
         {
           "title": "印度｜日薪五美元的搬运工，拒绝再打一份工",
