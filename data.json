@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "days": [
+    {
+      "date": "2027-01-01",
+      "wechat": [],
+      "xiaohongshu": [
+        {
+          "title": "美国｜一位母亲开了间面包店，亲生儿子竟是多年的顾客",
+          "type": "电影／家庭与亲情｜美国",
+          "source": "EEW Magazine",
+          "published": "2026-12-28；报道涉及 Netflix 电影《Give Me Some Sugah》及芝加哥面包店经营者 Lenore Lindsey、Vamarr Hunter",
+          "text": "Lenore Lindsey 17 岁时将儿子送养。多年后，儿子 Vamarr Hunter 成了她在芝加哥经营的面包店的常客，两人起初并不知道彼此的血缘关系。这段经历被 Netflix 改编为电影《Give Me Some Sugah》。报道还称，面包店曾经营困难并面临被驱逐风险，电影上映后订单大增，店方不得不暂时关闭线上订购渠道；儿子如今也在店里帮忙烘焙。",
+          "maturity": "人物关系及电影改编信息应进一步以当事人采访、影片官方资料交叉核实；现有来源为媒体报道",
+          "links": [
+            {
+              "label": "EEW Magazine｜原始报道",
+              "url": "https://www.eewmagazineonline.com/latest-news/2026/12/28/most-read-eew-stories-december-2026"
+            }
+          ]
+        },
+        {
+          "title": "印度｜一个男孩想让女孩也能理直气壮地请病假",
+          "type": "青少年文化／身体与月经教育｜印度",
+          "source": "NPR／KNPR｜年度人物回顾",
+          "published": "2026-12-28；Aadvik Jain 约 14 岁时发起相关倡议，2026 年获戴安娜奖",
+          "text": "Aadvik Jain 发现，女性好友严重痛经时没有得到足够重视，而自己脚趾骨折时却受到了悉心照料。他与三位朋友创立 Team Period，通过街头表演、工作坊等方式消除月经羞耻。他希望女孩能够自然地告诉父亲自己痛经，而父亲也能自然地递来热水袋。报道介绍，他于 2026 年获得戴安娜奖。",
+          "maturity": "需进一步核对 Team Period 官方资料、戴安娜奖获奖记录及 NPR 原始采访；现有链接为 NPR 内容的 KNPR 发布页",
+          "links": [
+            {
+              "label": "KNPR／NPR｜原始报道",
+              "url": "https://www.knpr.org/npr/2026-12-28/lost-your-mojo-take-inspiration-from-these-resolute-humans-we-profiled-in-2026"
+            }
+          ]
+        },
+        {
+          "title": "意大利｜那些对出走上瘾的女人",
+          "type": "文学／女性与漂泊｜意大利",
+          "source": "The New York Review of Books｜Caroline Moorehead",
+          "published": "2026-12-03；围绕意大利作家 Fausta Cialente 及其小说《A Very Cold Winter》的英译本展开",
+          "text": "意大利作家 Fausta Cialente 曾长期生活在埃及。她的创作反复出现无根的女性、不断出走的女孩，以及难以建立归属感的人物。Caroline Moorehead 在《Home and Away》一文中重新梳理 Cialente 的创作生涯，并讨论其作品中的女性漂泊经验。当前可访问链接为期刊目录页，尚未核实评论全文及其中具体论述。",
+          "maturity": "待补原文全文；目前仅有期刊目录及导读层面的信息，不宜将概括当作评论原句",
+          "links": [
+            {
+              "label": "The New York Review of Books｜2026-12-03 期刊目录",
+              "url": "https://www.nybooks.com/issues/2026/12/03/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "wechat": [
